@@ -1,592 +1,364 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth overflow-x-hidden w-full">
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>HomiLab AI - Engineering at Enterprise Scale</title>
-    <meta name="description" content="High-performance autonomous systems and zero-latency cloud infrastructure for global enterprise leaders." />
-    
-    <!-- Custom Favicon (SVG Data URI) -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%232563EB%22/><text x=%2250%22 y=%2272%22 font-family=%22Arial%22 font-size=%2265%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22white%22>H</text></svg>">
-    
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="true" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif']
-                    },
-                    colors: {
-                        background: '#050505', /* True Black */
-                        foreground: '#ffffff',
-                        primary: {
-                            DEFAULT: '#2563EB', /* Electric Blue */
-                            hover: '#1D4ED8',
-                            foreground: '#ffffff',
-                        },
-                        muted: {
-                            DEFAULT: '#171717',
-                            foreground: '#A1A1AA',
-                        },
-                        card: {
-                            DEFAULT: '#0A0A0A',
-                            foreground: '#ffffff',
-                        },
-                        border: 'rgba(255,255,255,0.08)'
-                    }
-                }
-            }
-        }
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HomiLab AI – Your home, decoded</title>
+<meta name="description" content="HomiLab AI helps salaried employees, business owners and people with low or no income proof explore loans against property. See your path in five steps.">
+<meta name="theme-color" content="#03100f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HomiLab AI – Your home, decoded">
+<meta property="og:description" content="Salaried, self-employed or no income proof. HomiLab turns your property into a loan path.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#03100f;--ink:#eafffb;--mut:#8fb5ae;--glass:rgba(255,255,255,.055);--bd:rgba(255,255,255,.13);--t1:#22e6c3;--t2:#0bb3a3;--gold:#f6c76b;--acc:#2ff0cd;--btnink:#012320;--orb:.5;--glow:rgba(34,230,195,.35);
+--f:"Sora","Avenir Next","Segoe UI",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f2faf8;--ink:#052a27;--mut:#4c7670;--glass:rgba(255,255,255,.82);--bd:rgba(6,95,86,.17);--t1:#12c4aa;--t2:#0a9a8c;--gold:#e5a52f;--acc:#0a7d72;--orb:.32;--glow:rgba(18,196,170,.3)}}
+:root[data-theme="light"]{--bg:#f2faf8;--ink:#052a27;--mut:#4c7670;--glass:rgba(255,255,255,.82);--bd:rgba(6,95,86,.17);--t1:#12c4aa;--t2:#0a9a8c;--gold:#e5a52f;--acc:#0a7d72;--orb:.32;--glow:rgba(18,196,170,.3)}
+html{background:var(--bg)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font:400 15.5px/1.55 var(--f);color:var(--ink);overflow-x:hidden;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(var(--bd) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
+.aur i{position:fixed;z-index:-1;border-radius:50%;filter:blur(70px);opacity:var(--orb);pointer-events:none;animation:fl 20s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:340px;height:340px;left:-120px;top:-60px;background:var(--t1)}
+.aur i:nth-child(2){width:280px;height:280px;right:-110px;top:46%;background:var(--gold);animation-delay:-8s}
+.aur i:nth-child(3){width:300px;height:300px;left:10%;bottom:-120px;background:var(--t2);animation-delay:-14s}
+@keyframes fl{to{transform:translate(40px,50px) scale(1.12)}}
+.w{max-width:620px;margin:0 auto;padding:0 18px}
+h1,h2,p{margin:0}
+h1{font:800 clamp(2.2rem,10.5vw,3.6rem)/1.05 var(--f);letter-spacing:-.04em}
+h2{font:700 1.3rem/1.2 var(--f);letter-spacing:-.025em;margin-bottom:6px}
+:focus-visible{outline:3px solid var(--t1);outline-offset:3px}
+button{font-family:var(--f);color:var(--ink)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;background:linear-gradient(135deg,var(--t1),var(--t2));color:var(--btnink);font:700 1rem var(--f);border-radius:16px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px var(--glow)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--t1);box-shadow:none;min-height:50px}
+.hero{min-height:90vh;min-height:90svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 0 20px}
+.logo{align-self:flex-start;font:800 1.1rem var(--f);letter-spacing:-.02em}
+.scene{width:min(90vw,350px);height:auto;margin:6px 0 4px;overflow:visible}
+.scene .rg{transform-box:fill-box;transform-origin:center;animation:sp 60s linear infinite}
+.scene .rg.r{animation-direction:reverse;animation-duration:44s}
+@keyframes sp{to{transform:rotate(360deg)}}
+.rv{transform-box:fill-box;transform-origin:bottom;animation:rv 4.2s ease-in-out infinite alternate}
+@keyframes rv{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.beam{animation:bm 4.2s ease-in-out infinite alternate}
+@keyframes bm{from{transform:translateY(0)}to{transform:translateY(-200px)}}
+.pl{stroke-dasharray:7 220;animation:pl 3s linear infinite}
+@keyframes pl{from{stroke-dashoffset:227}to{stroke-dashoffset:0}}
+.nd{animation:nd 3s ease-in-out infinite}
+@keyframes nd{50%{opacity:.35}}
+.nl{font:600 11px var(--f);fill:var(--mut);text-anchor:middle}
+.hero p{color:var(--mut);max-width:30ch;margin:12px 0 22px;font-size:1rem}
+.hero .btn{max-width:420px}
+.c{background:var(--glass);border:1px solid var(--bd);border-radius:24px;padding:20px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.sn{font:700 .8rem var(--f);color:var(--acc)}
+.sb{display:flex;gap:4px;width:104px}
+.sb i{flex:1;height:5px;border-radius:5px;background:var(--bd);position:relative;overflow:hidden}
+.sb i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--t1),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .45s calc(var(--d) * .14s)}
+.in .sb i.d::after{transform:scaleX(1)}
+.mut{color:var(--mut)}
+.seg3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 14px}
+.seg3 button{min-height:52px;padding:6px;background:none;border:1.5px solid var(--bd);border-radius:14px;font:600 .82rem/1.25 var(--f);cursor:pointer;transition:.25s}
+.seg3 button[aria-pressed=true]{border-color:var(--t1);background:color-mix(in srgb,var(--t1) 16%,transparent);box-shadow:0 0 20px var(--glow)}
+.hook{font:700 1.1rem/1.3 var(--f);letter-spacing:-.02em;margin-bottom:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{padding:6px 12px;border-radius:999px;border:1px solid var(--t1);background:color-mix(in srgb,var(--t1) 12%,transparent);font:600 .78rem var(--f)}
+.rail{position:relative;padding-left:34px;margin-top:26px}
+.rail::before,.rail::after{content:"";position:absolute;left:11px;top:0;width:2px;border-radius:2px}
+.rail::before{bottom:0;background:var(--bd)}
+.rail::after{height:var(--rp,0px);background:linear-gradient(var(--t1),var(--gold));box-shadow:0 0 14px var(--t1)}
+.sec{position:relative;margin-bottom:22px}
+.sec::before{content:"";position:absolute;left:-31px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--bd);transition:.4s}
+.sec.on::before{background:var(--t1);border-color:var(--t1);box-shadow:0 0 16px var(--t1)}
+.hb{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:9;width:56px;height:56px;border-radius:50%;background:var(--glass);border:1px solid var(--bd);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hb svg{width:100%;height:100%;display:block}
+.hb .tr{fill:none;stroke:var(--bd);stroke-width:2.5}
+.hb .pg{fill:none;stroke:var(--t1);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:157;stroke-dashoffset:157;transition:stroke-dashoffset .6s;transform:rotate(-90deg);transform-origin:28px 28px}
+.hb .hp{fill:none;stroke:var(--bd);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s,filter .4s}
+.hb .hp.l{stroke:var(--t1);filter:drop-shadow(0 0 3px var(--t1))}
+.hb .gl{fill:var(--gold);opacity:0;transition:opacity .6s}.hb.full .gl{opacity:.4}
+.ring{display:block;width:170px;height:170px;margin:0 auto}
+.ring circle{fill:none;stroke-width:9}
+#rg{stroke:url(#rgr);stroke-linecap:round;stroke-dasharray:327;transition:stroke-dashoffset .5s}
+.ring text{fill:var(--ink);font:800 15px var(--f);text-anchor:middle}
+label{display:block;font:600 .85rem var(--f);color:var(--mut);margin:4px 0 2px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:none}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--t1),var(--gold))}
+input[type=range]::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--t1),var(--gold))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-11px;border-radius:50%;background:#fff;border:4px solid var(--gold);box-shadow:0 0 16px var(--gold)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--gold)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0}
+.tile{border:1.5px dashed var(--bd);border-radius:18px;padding:16px 8px;text-align:center;opacity:.55;transition:.45s}
+.tile svg{width:34px;height:34px;stroke:var(--acc);fill:none;stroke-width:1.7;display:block;margin:0 auto 6px}
+.tile b{display:block;font-size:.88rem}
+.tile.on{opacity:1;border:1.5px solid var(--t1);background:var(--glass);box-shadow:0 0 26px var(--glow),inset 0 0 22px color-mix(in srgb,var(--t1) 12%,transparent)}
+.joint{text-align:center;font:600 .78rem var(--f);color:var(--acc);margin:10px 0 12px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.num{font:800 1.45rem var(--f);color:var(--acc);letter-spacing:-.03em}
+.bars{display:flex;align-items:flex-end;gap:8px;height:110px;margin:10px 0 4px}
+.bars i{flex:1;height:12%;border-radius:8px 8px 3px 3px;background:var(--bd);transition:height .5s,background .5s,box-shadow .5s}
+.bars i.f{background:linear-gradient(var(--t1),var(--t2));box-shadow:0 0 16px var(--glow)}
+.ml{display:flex;gap:8px;margin-bottom:12px}.ml span{flex:1;text-align:center;font-size:.7rem;color:var(--mut)}
+.chips{display:flex;gap:8px}
+.chips button{flex:1;min-height:50px;background:none;border:1.5px solid var(--bd);border-radius:14px;font:600 .88rem var(--f);cursor:pointer;transition:.4s}
+.chips button[aria-pressed=true]{opacity:.35;text-decoration:line-through}
+.merge{display:flex;gap:6px;margin:14px 0 4px}
+.merge i{flex:1;height:18px;border-radius:9px;background:var(--bd);transition:.4s}
+.merge i.f{background:linear-gradient(90deg,var(--t1),var(--gold));box-shadow:0 0 14px var(--glow)}
+.cap{font-size:.75rem;color:var(--mut);margin-bottom:12px}
+.small{font-size:.76rem;color:var(--mut);margin-top:10px}
+.apf{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;display:flex;align-items:center;height:62px;padding:0 19px;border-radius:31px;background:linear-gradient(135deg,var(--t1),var(--t2));color:var(--btnink);text-decoration:none;font:800 .92rem var(--f);box-shadow:0 8px 28px var(--glow);opacity:0;transform:scale(.6) translateY(24px);pointer-events:none;transition:opacity .4s,transform .4s}
+.apf::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--t1);animation:pg 2.4s ease-out infinite;pointer-events:none}
+@keyframes pg{from{transform:scale(1);opacity:.8}to{transform:scale(1.45);opacity:0}}
+.apf svg{width:24px;height:24px;flex:none;stroke:var(--btnink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.apf span{max-width:0;margin-left:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .4s,margin .4s,opacity .3s}
+.apf.x span,.apf:hover span,.apf:focus-visible span{max-width:170px;margin-left:10px;opacity:1}
+.sl{position:relative;height:60px;border-radius:30px;border:1.5px solid var(--t1);background:color-mix(in srgb,var(--t1) 10%,transparent);overflow:hidden;user-select:none;-webkit-user-select:none;margin-top:6px}
+.sl .fl{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--t1),var(--gold));opacity:.4;transition:width .3s}
+.sl-t{position:absolute;inset:0;display:grid;place-items:center;padding-left:54px;font:700 .9rem var(--f);color:var(--mut);pointer-events:none}
+.kn{position:absolute;left:4px;top:4px;width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--t1),var(--t2));display:grid;place-items:center;cursor:grab;touch-action:none;box-shadow:0 0 18px var(--glow);transition:transform .3s}
+.kn svg{width:26px;height:26px;stroke:var(--btnink);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.apf.show{opacity:1;transform:none;pointer-events:auto}
+.ft{text-align:center;padding-top:6px}.ft b{display:block;font:800 1.15rem var(--f);letter-spacing:-.02em;color:var(--ink)}.bk{margin-top:6px;padding-top:26px;border-top:1px solid var(--bd)}.bk>span{display:block;margin-top:4px}
+.fl2{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin:14px 0 6px}
+.fl2 button{min-height:44px;padding:0 14px;background:none;border:0;color:var(--ink);font:600 .85rem var(--f);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--bd);cursor:pointer}
+.fl2 button:hover{text-decoration-color:var(--t1)}
+.cr{font-size:.74rem;color:var(--mut);margin:0}
+.how{margin-top:10px;margin-bottom:28px}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.hg>div{padding:16px 14px;border:1px solid var(--bd);background:var(--glass);border-radius:18px}
+.hg>div:last-child{border-color:var(--gold)}
+.hg svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px;display:block}
+.hg b{display:block;font:700 .95rem var(--f)}
+.hg span{display:block;font-size:.8rem;color:var(--mut);margin-top:2px;line-height:1.4}
+.ct{text-align:left;font:800 1.55rem/1.1 var(--f);letter-spacing:-.03em;margin:26px 4px 6px;color:var(--ink)}
+.cs{text-align:left;margin:0 4px 14px;font-size:.88rem;color:var(--mut)}
+.cau{margin:0 0 20px;border-radius:22px;overflow:hidden;background:var(--glass);border:.5px solid var(--bd);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 14px 40px rgba(0,0,0,.16)}
+.r2{position:relative;display:flex;gap:14px;align-items:flex-start;padding:15px 16px;text-align:left;opacity:0;transform:translateY(12px);transition:opacity .7s calc(var(--i) * .12s),transform .7s calc(var(--i) * .12s) cubic-bezier(.2,.8,.2,1),background .2s}
+.cau.in .r2{opacity:1;transform:none}
+.r2+.r2::before{content:"";position:absolute;top:0;left:64px;right:0;height:.5px;background:var(--bd)}
+.r2:active{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.ic{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;box-shadow:inset 0 .5px 0 rgba(255,255,255,.45),0 2px 8px rgba(0,0,0,.18)}
+.ic svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cau .r2 b{display:block;font:600 .96rem/1.3 var(--f);letter-spacing:-.01em;color:var(--ink)}
+.cau .r2 span{display:block;font-size:.8rem;line-height:1.45;color:var(--mut);margin-top:3px}
 
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
 
-    <style>
-        body { background-color: #050505; color: #ffffff; }
-        .glass-nav { background: rgba(5, 5, 5, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
-        .glass-card { background: #0A0A0A; border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.3s ease; }
-        .glass-card:hover { border-color: rgba(37, 99, 235, 0.3); box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.1); }
-        .text-glow { text-shadow: 0 0 20px rgba(37, 99, 235, 0.4); }
-        
-        /* Custom Range Slider for Dashboard UI */
-        input[type=range] { -webkit-appearance: none; background: transparent; width: 100%; }
-        input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 16px; width: 16px; border-radius: 50%; background: #2563EB; cursor: pointer; margin-top: -6px; }
-        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: #1F2937; border-radius: 2px; }
-    </style>
+dialog{width:100%;max-width:640px;max-height:90vh;max-height:90dvh;margin:auto auto 0;padding:0;border:1px solid var(--bd);border-radius:24px 24px 0 0;background:var(--bg);color:var(--ink);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(2,12,11,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px 12px;border-bottom:1px solid var(--bd)}
+.dh h3{margin:0;font:700 1.1rem var(--f);letter-spacing:-.02em}
+.dx{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:none;font-size:1.05rem;cursor:pointer}
+.db{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 18px calc(26px + env(safe-area-inset-bottom,0px));font-size:.9rem;line-height:1.6}
+.db h4{font:700 .95rem var(--f);margin:18px 0 4px;color:var(--acc)}
+.db p{margin:0 0 8px}.db ul{margin:0 0 8px;padding-left:20px}.db li{margin-bottom:4px}
+.db .up{color:var(--mut);font-size:.78rem}
+body.lock{overflow:hidden}
+@media (min-width:760px){dialog{margin:auto;border-radius:24px;max-height:80vh}}
+footer{padding:18px 0 calc(96px + env(safe-area-inset-bottom,0px));font-size:.8rem;color:var(--mut)}
+@media (min-width:760px){body{font-size:16.5px}.hero .btn{width:auto;padding:0 40px}}
+@media (prefers-reduced-motion:reduce){.aur i,.scene .rg,.pl,.nd{animation:none}.rv,.beam{animation:none}.beam{opacity:0}.apf::after{animation:none}*{transition:none!important}}
+</style>
 </head>
-<body class="font-sans antialiased flex flex-col min-h-screen selection:bg-primary selection:text-white overflow-x-hidden w-full">
+<body>
+<div class="aur" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="hb" id="hb" role="img" aria-label="Your journey progress"><svg viewBox="0 0 56 56"><defs><radialGradient id="hgl"><stop offset="0" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--gold)" stop-opacity="0"/></radialGradient></defs><circle class="tr" cx="28" cy="28" r="25"/><circle class="pg" id="pg" cx="28" cy="28" r="25"/><circle class="gl" cx="28" cy="29" r="15" fill="url(#hgl)"/><g transform="translate(10 11) scale(.9)"><path class="hp" d="M5 33h30"/><path class="hp" d="M9 33V19h22v14"/><path class="hp" d="M17 33v-8h6v8M12.5 23.5h3M24.5 23.5h3"/><path class="hp" d="M4 20 20 6l16 14"/><path class="hp" d="M20 1v3M33 6l-2 2M7 6l2 2"/></g></svg></div>
+<main class="w">
+<header class="hero">
+<div class="logo">HomiLab AI</div>
+<svg class="scene" viewBox="0 0 320 300" role="img" aria-label="A house being scanned by a lab, with four signals feeding into it">
+<defs>
+<linearGradient id="gl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--t1)" stop-opacity=".55"/><stop offset="1" stop-color="var(--gold)" stop-opacity=".55"/></linearGradient>
+<linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--t1)" stop-opacity="0"/><stop offset=".5" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--t1)" stop-opacity="0"/></linearGradient>
+<clipPath id="cp"><rect class="rv" x="0" y="70" width="320" height="200"/></clipPath>
+</defs>
+<g class="rg"><circle cx="160" cy="170" r="138" fill="none" stroke="var(--bd)" stroke-width="1.5" stroke-dasharray="2 9"/></g>
+<g class="rg r"><circle cx="160" cy="170" r="112" fill="none" stroke="var(--bd)" stroke-width="1.5" stroke-dasharray="14 10"/></g>
+<g stroke="var(--bd)" stroke-width="1.5"><line x1="50" y1="90" x2="160" y2="175"/><line x1="270" y1="90" x2="160" y2="175"/><line x1="50" y1="250" x2="160" y2="175"/><line x1="270" y1="250" x2="160" y2="175"/></g>
+<g stroke="var(--t1)" stroke-width="2.5" stroke-linecap="round" fill="none"><line class="pl" x1="50" y1="90" x2="160" y2="175"/><line class="pl" style="animation-delay:-.8s" x1="270" y1="90" x2="160" y2="175"/><line class="pl" style="animation-delay:-1.6s" x1="270" y1="250" x2="160" y2="175"/><line class="pl" style="animation-delay:-2.3s" x1="50" y1="250" x2="160" y2="175"/></g>
+<g fill="var(--bg)" stroke="var(--t1)" stroke-width="2"><circle class="nd" cx="50" cy="90" r="7"/><circle class="nd" style="animation-delay:-.7s" cx="270" cy="90" r="7"/><circle class="nd" style="animation-delay:-1.4s" cx="270" cy="250" r="7"/><circle class="nd" style="animation-delay:-2.1s" cx="50" cy="250" r="7"/></g>
+<text class="nl" x="50" y="70">Credit score</text><text class="nl" id="n2l" x="270" y="70">Salary credits</text><text class="nl" x="270" y="278">Title and papers</text><text class="nl" x="50" y="278">Existing EMIs</text>
+<g fill="none" stroke="var(--t1)" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round" opacity=".7"><path d="M80 150 160 80l80 70M95 140v110h130V140M145 250v-50h30v50"/><rect x="108" y="165" width="24" height="24"/><rect x="188" y="165" width="24" height="24"/></g>
+<g clip-path="url(#cp)" style="filter:drop-shadow(0 0 8px var(--glow))" stroke="var(--t1)" stroke-width="2.5" stroke-linejoin="round" fill="url(#gl)"><path d="M80 150 160 80l80 70z"/><path d="M95 140h130v110H95z"/><path d="M145 250v-50h30v50z" fill="var(--bg)"/><rect x="108" y="165" width="24" height="24" fill="var(--bg)"/><rect x="188" y="165" width="24" height="24" fill="var(--bg)"/></g>
+<line class="beam" x1="62" y1="270" x2="258" y2="270" stroke="url(#bm)" stroke-width="4" stroke-linecap="round" style="filter:drop-shadow(0 0 6px var(--gold))"/>
+</svg>
+<h1>Your home, decoded.</h1>
+<p>Salaried, self-employed or no income proof. HomiLab turns your property into a loan path.</p>
+<a class="btn" href="#who">See your path</a>
+</header>
 
-    <!-- Header -->
-    <header class="sticky top-0 z-50 w-full glass-nav">
-        <div class="container px-4 sm:px-6 flex h-16 items-center justify-between mx-auto max-w-7xl relative">
-            <a href="/" class="flex items-center gap-2">
-                <div class="bg-primary p-1.5 rounded-lg shrink-0">
-                    <i data-lucide="cpu" class="text-white w-5 h-5"></i>
-                </div>
-                <span class="text-xl font-bold tracking-tight text-foreground">HomiLab <span class="text-primary">AI</span></span>
-            </a>
-            
-            <!-- Desktop Nav -->
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
-                <a class="text-muted-foreground hover:text-white transition-colors" href="#services">Services</a>
-                <a class="text-muted-foreground hover:text-white transition-colors" href="#methodology">Methodology</a>
-                <a class="text-muted-foreground hover:text-white transition-colors" href="#tech">Tech</a>
-                <a class="bg-primary text-white hover:bg-primary-hover font-semibold px-5 py-2 rounded-md transition-all shadow-[0_0_15px_rgba(37,99,235,0.25)]" href="#contact">
-                    Get in touch
-                </a>
-            </nav>
+<section class="c" id="who">
+<h2>Who’s applying?</h2>
+<div class="seg3" id="per"><button data-k="s" aria-pressed="true">Salaried</button><button data-k="b" aria-pressed="false">Business owner</button><button data-k="n" aria-pressed="false">No income proof</button></div>
+<div class="hook" id="hook"></div>
+<div class="small" style="margin:0 0 8px">We look at</div>
+<div class="pills" id="look"></div>
+</section>
 
-            <!-- Mobile Hamburger -->
-            <button id="menu-toggle" class="md:hidden p-2 text-muted-foreground hover:text-white transition-colors">
-                <i id="menu-icon" data-lucide="menu" class="w-6 h-6"></i>
-            </button>
+<div class="rail" id="rail">
+<section class="sec" id="s1"><div class="c" data-n="1" data-t="Property value">
+<h2>Know your property’s value.</h2>
+<svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="rgr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--t1)"/><stop offset="1" stop-color="var(--gold)"/></linearGradient></defs><circle cx="60" cy="60" r="52" stroke="var(--bd)"/><circle id="rg" cx="60" cy="60" r="52" stroke-dashoffset="327" transform="rotate(-90 60 60)"/><text id="rt" x="60" y="66"></text></svg>
+<label for="val">Drag to set your estimate</label>
+<input id="val" type="range" min="1000000" max="100000000" step="500000" value="10000000">
+<p class="small">Your estimate. The lender runs its own valuation.</p>
+</div></section>
 
-            <!-- Mobile Nav Menu -->
-            <div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-[#050505]/95 backdrop-blur-lg border-b border-border/60 px-6 py-6 flex flex-col space-y-4 text-center font-medium shadow-xl z-50">
-                <a class="mobile-link text-muted-foreground hover:text-primary py-2 border-b border-white/5" href="#services">Services</a>
-                <a class="mobile-link text-muted-foreground hover:text-primary py-2 border-b border-white/5" href="#methodology">Methodology</a>
-                <a class="mobile-link text-muted-foreground hover:text-primary py-2 border-b border-white/5" href="#tech">Tech</a>
-                <a class="mobile-link bg-primary text-white font-bold py-3 rounded-lg shadow-lg mt-2" href="#contact">Get in touch</a>
-            </div>
-        </div>
-    </header>
+<section class="sec" id="s2"><div class="c" data-n="2" data-t="Month 1">
+<h2>Month 1: loan and account, together.</h2>
+<div class="tiles"><div class="tile" id="t-l"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="12"/><path d="M13 18h10M18 13v10"/></svg><b>Small loan</b></div><div class="tile" id="t-a"><svg viewBox="0 0 36 36"><path d="M4 14 18 6l14 8M7 14v12M14 14v12M22 14v12M29 14v12M4 29h28"/></svg><b>Premium account</b></div></div>
+<div class="joint" id="jt">Same month, side by side</div>
+<button class="btn ghost" id="go">Start Month 1</button>
+<p class="small">The account opens with the partner bank, in your name.</p>
+</div></section>
 
-    <main class="flex-1 w-full overflow-hidden">
-        <!-- Hero Section -->
-        <section class="relative pt-20 pb-16 md:pt-32 md:pb-24 w-full flex flex-col items-center justify-center text-center px-4">
-            <div class="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/10 via-background to-background"></div>
-            
-            <div class="relative z-10 max-w-4xl mx-auto space-y-6 md:space-y-8">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-primary/30 bg-primary/5 text-primary text-[10px] sm:text-xs font-semibold tracking-widest uppercase">
-                    <i data-lucide="zap" class="w-3.5 h-3.5"></i>
-                    AI-Driven Cloud Infrastructure
-                </div>
-                
-                <h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-tighter leading-tight">
-                    Engineering at <br class="hidden sm:block" />
-                    <span class="text-primary text-glow">Enterprise Scale.</span>
-                </h1>
-                
-                <p class="text-sm md:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-                    HomiLab AI Solutions PVT LTD engineers high-performance autonomous systems and zero-latency cloud infrastructure for global enterprise leaders.
-                </p>
-                
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-                    <a href="#contact" class="w-full sm:w-auto bg-primary text-white font-semibold px-8 py-3.5 rounded-lg hover:bg-primary-hover transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(37,99,235,0.3)]">
-                        Book Technical Audit <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                    </a>
-                    <a href="#tech" class="w-full sm:w-auto bg-transparent border border-border text-white font-semibold px-8 py-3.5 rounded-lg hover:bg-white/5 transition-all flex items-center justify-center gap-2">
-                        View Case Studies
-                    </a>
-                </div>
-            </div>
+<section class="sec" id="s3"><div class="c" data-n="3" data-t="Build record">
+<div class="row"><h2>Build your record.</h2><span class="num" id="sn">0/6</span></div>
+<div class="bars" id="bars"></div>
+<div class="ml"><span>M1</span><span>M2</span><span>M3</span><span>M4</span><span>M5</span><span>M6</span></div>
+<button class="btn ghost" id="rep">Repay on time</button>
+<p class="small">Each on-time month adds to your proof. Illustrative.</p>
+</div></section>
 
-            <!-- Stats Row -->
-            <div class="relative z-10 w-full max-w-5xl mx-auto mt-20 md:mt-28 border-y border-border py-8 grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-border/0 md:divide-border/50 text-center">
-                <div>
-                    <p class="text-2xl md:text-4xl font-bold text-white mb-1">99.99%</p>
-                    <p class="text-[10px] text-muted-foreground uppercase tracking-widest font-semibold">SLA Uptime</p>
-                </div>
-                <div>
-                    <p class="text-2xl md:text-4xl font-bold text-white mb-1">12ms</p>
-                    <p class="text-[10px] text-muted-foreground uppercase tracking-widest font-semibold">Avg Latency</p>
-                </div>
-                <div>
-                    <p class="text-2xl md:text-4xl font-bold text-white mb-1">2.5TB</p>
-                    <p class="text-[10px] text-muted-foreground uppercase tracking-widest font-semibold">Data Sync</p>
-                </div>
-                <div>
-                    <p class="text-2xl md:text-4xl font-bold text-white mb-1">500+</p>
-                    <p class="text-[10px] text-muted-foreground uppercase tracking-widest font-semibold">Deployments</p>
-                </div>
-            </div>
-        </section>
+<section class="sec" id="s4"><div class="c" data-n="4" data-t="One loan">
+<h2>Merge into one loan.</h2>
+<p class="mut" style="margin-bottom:10px">Tap a loan to take it over.</p>
+<div class="chips" id="ch"><button>Loan A</button><button>Loan B</button><button>Card</button></div>
+<div class="merge" id="mg"><i></i><i></i><i></i></div>
+<div class="cap">Loan against property</div>
+<div class="row"><span class="mut">Your EMIs</span><span class="num" id="emi">3</span></div>
+<p class="small">Amount, rate and tenure are the lender’s.</p>
+</div></section>
 
-        <!-- Logo Cloud -->
-        <section class="py-10 border-b border-border bg-black/40">
-            <div class="container mx-auto px-4 text-center">
-                <p class="text-[10px] text-muted-foreground uppercase tracking-widest font-semibold mb-8">Trusted by Engineering Teams Worldwide</p>
-                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
-                    <div class="flex items-center gap-2"><i data-lucide="cloud" class="w-6 h-6"></i><span class="font-bold text-lg">CloudScale</span></div>
-                    <div class="flex items-center gap-2"><i data-lucide="database" class="w-6 h-6"></i><span class="font-bold text-lg">Nexus Systems</span></div>
-                    <div class="flex items-center gap-2"><i data-lucide="shield" class="w-6 h-6"></i><span class="font-bold text-lg">SecureNet</span></div>
-                    <div class="flex items-center gap-2"><i data-lucide="box" class="w-6 h-6"></i><span class="font-bold text-lg">LogicGrid</span></div>
-                    <div class="flex items-center gap-2 hidden md:flex"><i data-lucide="activity" class="w-6 h-6"></i><span class="font-bold text-lg">PulseTech</span></div>
-                </div>
-            </div>
-        </section>
+<section class="sec" id="s5"><div class="c" data-n="5" data-t="Apply">
+<h2>Ready to apply?</h2>
+<div class="pills" id="sum" style="margin:6px 0 14px"></div>
+<div class="sl" id="sl" role="button" tabindex="0" aria-label="Slide to apply on WhatsApp"><div class="fl" id="fl"></div><span class="sl-t">Slide to apply</span><div class="kn" id="kn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
+<p class="small">Opens WhatsApp with your details filled in.</p>
+</div></section>
+</div>
+</main>
+<section class="w how" id="how"><h2>How we work</h2><div class="hg">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><b>You share</b><span>Your situation and property, on WhatsApp</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></svg><b>We review</b><span>A relationship manager checks your fit</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM9 12h6"/></svg><b>We match</b><span>Introduced to partner banks and NBFCs</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg><b>Lender decides</b><span>Valuation, verification and approval</span></div>
+</div><p class="small">We guide. The lender approves.</p></section>
+<footer><div class="w ft"><h3 class="ct">Caution</h3><p class="cs">Please read before you apply.</p>
+<div class="cau" id="cau">
+<div class="r2" style="--i:0"><div class="ic" style="background:linear-gradient(135deg,#2ee6c6,#0a9a8c)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg></div><div><b>Not a lender</b><span>We source loans for partner banks and NBFCs.</span></div></div>
+<div class="r2" style="--i:1"><div class="ic" style="background:linear-gradient(135deg,#ffd27a,#ee9f26)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.5l3 3 5-6"/></svg></div><div><b>The lender decides</b><span>Amount, rate and terms are set only by the lender. Figures here are illustrations, not offers.</span></div></div>
+<div class="r2" style="--i:2"><div class="ic" style="background:linear-gradient(135deg,#ff8f7e,#e5453b)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7M6 10v10h12V10M10 20v-5h4v5"/></svg></div><div><b>Your property secures it</b><span>A loan against property is secured by your property. Missed repayments put it at risk.</span></div></div>
+<div class="r2" style="--i:3"><div class="ic" style="background:linear-gradient(135deg,#34d399,#0d7a5f)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6zM9 12l2.2 2.2L15 10.5"/></svg></div><div><b>Stay safe</b><span>Never share OTPs, PINs or card details. Pay only through official channels confirmed in writing.</span></div></div>
+</div>
+<div class="bk"><b>HomiLab AI</b><span>Your home. Our lab. Your next step.</span><div class="fl2"><button data-open="dp">Privacy Policy</button><button data-open="dt">Terms &amp; Conditions</button></div></div>
+<p class="cr">© <span id="yr">2026</span> HomiLab AI. All rights reserved.</p></div></footer>
+<dialog id="dp" aria-labelledby="dpt"><div class="dh"><h3 id="dpt">Privacy Policy</h3><button class="dx" data-close aria-label="Close">✕</button></div><div class="db">
+<p class="up">Last updated: December 2026</p>
+<p>HomiLab AI (“we”, “us”) respects your privacy. This policy explains what we collect when you use this website and how we handle it.</p>
+<h4>What we collect</h4>
+<p>This website has no accounts and does not itself store the values you enter in its widgets, such as your property value or your situation. Those stay in your browser. We receive information only when you choose to message us on WhatsApp. That message may include details pre-filled by this page (your situation and approximate property value) and anything else you choose to share.</p>
+<h4>How we use it</h4>
+<ul><li>To reply to your enquiry and guide you through the process</li><li>To connect you with partner banks or NBFCs when you ask us to</li><li>To meet legal and regulatory requirements</li></ul>
+<h4>Sharing</h4>
+<p>We share your details with a partner bank or NBFC only to process your enquiry, and only with your consent. We do not sell your personal data.</p>
+<h4>Sensitive information</h4>
+<p>Never share OTPs, PINs or card numbers with anyone, including us. Send documents only through the process your relationship manager confirms.</p>
+<h4>Third-party services</h4>
+<p>WhatsApp (Meta) handles messages under its own terms and privacy policy. This site loads fonts from Google Fonts, which may receive your IP address and device information. Our hosting platform may keep standard server logs.</p>
+<h4>Security and retention</h4>
+<p>We use reasonable safeguards, but no method of storage or transmission is completely secure. We keep your information only as long as needed for your enquiry and for legal or regulatory reasons.</p>
+<h4>Your rights</h4>
+<p>Under applicable Indian law, including the Digital Personal Data Protection Act, 2023, you may ask to access, correct or erase your personal data, or withdraw your consent. Message us on WhatsApp with your request.</p>
+<h4>Children</h4>
+<p>This website is for people aged 18 and over.</p>
+<h4>Changes</h4>
+<p>We may update this policy. The date above shows the latest version.</p>
+<h4>Contact</h4>
+<p>Message us on WhatsApp using the Apply button on this page.</p>
+</div></dialog>
+<dialog id="dt" aria-labelledby="dtt"><div class="dh"><h3 id="dtt">Terms &amp; Conditions</h3><button class="dx" data-close aria-label="Close">✕</button></div><div class="db">
+<p class="up">Last updated: December 2026</p>
+<h4>About us</h4>
+<p>HomiLab AI helps people explore property-backed loan options and connects them with partner banks and NBFCs. We are not a lender, and we do not sanction or disburse loans.</p>
+<h4>No offer or guarantee</h4>
+<p>Everything on this website, including the steps, sliders, charts and examples, is illustrative. Nothing here is an offer, commitment or guarantee of approval. Eligibility, loan amount, interest rate, tenure, fees and all other terms are decided only by the lender after its own checks, including property valuation and legal verification.</p>
+<h4>Your information</h4>
+<p>You agree to give accurate and complete information. False information may lead to rejection and legal consequences.</p>
+<h4>Fees and payments</h4>
+<p>Ask the lender or your relationship manager for full details of any fee before you agree to pay it. Pay only through official channels confirmed in writing, and never share OTPs or PINs.</p>
+<h4>Using the website</h4>
+<p>Use it lawfully and only for your own genuine enquiry. Do not copy, scrape, resell or interfere with it.</p>
+<h4>Intellectual property</h4>
+<p>The HomiLab AI name, logo, design and content belong to HomiLab AI. You may not use them without written permission.</p>
+<h4>Third-party services</h4>
+<p>Services such as WhatsApp are governed by their own terms. We are not responsible for them.</p>
+<h4>Limitation of liability</h4>
+<p>To the extent permitted by law, HomiLab AI is not liable for any loss arising from your use of this website or from a lender’s decision. The website is provided “as is”.</p>
+<h4>Changes</h4>
+<p>We may update these terms at any time. Continued use of the website means you accept the updated terms.</p>
+<h4>Governing law</h4>
+<p>These terms are governed by the laws of India. Courts at Kolkata have jurisdiction.</p>
+<h4>Contact</h4>
+<p>Message us on WhatsApp using the Apply button on this page.</p>
+</div></dialog>
+<a class="apf cta" id="apf" href="#" aria-label="Apply on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.5 12.5 12 9.5l3.5 3M9.6 12v3.4h4.8V12"/></svg><span>Apply on WhatsApp</span></a>
 
-        <!-- Services / Tech Verticals -->
-        <section id="services" class="py-20 md:py-32 bg-background relative">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6">
-                    <div class="max-w-2xl">
-                        <p class="text-[10px] text-primary uppercase tracking-widest font-bold mb-3">Enterprise Capabilities</p>
-                        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Core Technology Verticals</h2>
-                        <p class="text-sm text-muted-foreground leading-relaxed">Precision-engineered solutions built on an open-source ethos. We architecture systems that scale infinitely and perform instantly.</p>
-                    </div>
-                    <a href="#contact" class="text-primary hover:text-white text-sm font-semibold flex items-center gap-2 transition-colors">
-                        Advance your architecture <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                    </a>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <!-- Card 1 -->
-                    <div class="glass-card p-8 rounded-2xl flex flex-col group">
-                        <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6">
-                            <i data-lucide="bot" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">Autonomous Agents</h3>
-                        <p class="text-sm text-muted-foreground mb-6 flex-grow leading-relaxed">Custom LLM integrations and automated workflows for predictive analytics, data routing, and real-time operations.</p>
-                        <ul class="space-y-3 text-xs text-muted-foreground">
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Neural Routing</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Agentic Orchestration</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Predict Engine</li>
-                        </ul>
-                    </div>
-                    <!-- Card 2 -->
-                    <div class="glass-card p-8 rounded-2xl flex flex-col group">
-                        <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6">
-                            <i data-lucide="cloud-cog" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">Enterprise Cloud Ops</h3>
-                        <p class="text-sm text-muted-foreground mb-6 flex-grow leading-relaxed">Multi-cloud and hybrid infrastructure design ensuring zero downtime, load balancing, and instant regional replication.</p>
-                        <ul class="space-y-3 text-xs text-muted-foreground">
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Distributed Clusters</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Global Load Balancers</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Zero-Downtime Migration</li>
-                        </ul>
-                    </div>
-                    <!-- Card 3 -->
-                    <div class="glass-card p-8 rounded-2xl flex flex-col group">
-                        <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6">
-                            <i data-lucide="database-zap" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">Data Engineering</h3>
-                        <p class="text-sm text-muted-foreground mb-6 flex-grow leading-relaxed">High-throughput data pipelines, ETL architecture, and real-time streaming databases optimized for sub-millisecond query results.</p>
-                        <ul class="space-y-3 text-xs text-muted-foreground">
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Stream ETL</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Data Warehouse Scaling</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Vector DB Config</li>
-                        </ul>
-                    </div>
-                    <!-- Card 4 -->
-                    <div class="glass-card p-8 rounded-2xl flex flex-col group">
-                        <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6">
-                            <i data-lucide="shield-alert" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">AI Security Audit</h3>
-                        <p class="text-sm text-muted-foreground mb-6 flex-grow leading-relaxed">Comprehensive stress testing of LLM endpoints, vulnerability assessments, and strict compliance alignment for enterprise data.</p>
-                        <ul class="space-y-3 text-xs text-muted-foreground">
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Penetration Testing</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Endpoint Encryption</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-primary"></i> Red Team Analysis</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Methodology -->
-        <section id="methodology" class="py-20 bg-background border-t border-border">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <div class="mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Our Engineering <span class="text-primary text-glow">Methodology.</span></h2>
-                    <p class="text-sm text-muted-foreground leading-relaxed max-w-2xl">We follow a rigorous, developer-centric pipeline to ensure every sprint and every deploy compounds into resilient, highly scalable infrastructure.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="glass-card p-6 rounded-xl border-l-2 border-l-border hover:border-l-primary transition-all">
-                        <div class="text-primary mb-4"><i data-lucide="search-code" class="w-6 h-6"></i></div>
-                        <h3 class="font-bold text-lg mb-2">01. Technical Discovery</h3>
-                        <p class="text-xs text-muted-foreground leading-relaxed">Deep dive into your current architecture, codebase bottlenecks, endpoint latency, and data silos to map out a clear technical fix.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl border-l-2 border-l-border hover:border-l-primary transition-all">
-                        <div class="text-primary mb-4"><i data-lucide="layout-template" class="w-6 h-6"></i></div>
-                        <h3 class="font-bold text-lg mb-2">02. Architecture Design</h3>
-                        <p class="text-xs text-muted-foreground leading-relaxed">Engineering a clean, blueprint layout detailing backend microservices, API gateways, database clusters, and region deployment.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl border-l-2 border-l-border hover:border-l-primary transition-all">
-                        <div class="text-primary mb-4"><i data-lucide="terminal-square" class="w-6 h-6"></i></div>
-                        <h3 class="font-bold text-lg mb-2">03. Rapid Deployment</h3>
-                        <p class="text-xs text-muted-foreground leading-relaxed">CI/CD pipelines spin up containers automatically. Automated testing ensures zero breaking changes enter the production environment.</p>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl border-l-2 border-l-border hover:border-l-primary transition-all">
-                        <div class="text-primary mb-4"><i data-lucide="rocket" class="w-6 h-6"></i></div>
-                        <h3 class="font-bold text-lg mb-2">04. Optimization & Scale</h3>
-                        <p class="text-xs text-muted-foreground leading-relaxed">Continuous monitoring via custom Grafana dashboards, auto-scaling worker nodes, and keeping compute costs strictly optimized.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Split Section: Why Us & UI Mockup -->
-        <section class="py-20 md:py-32 bg-card/30 border-y border-border">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                    <!-- Left: Text -->
-                    <div>
-                        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">Why HomiLab?</h2>
-                        <p class="text-sm text-muted-foreground leading-relaxed mb-10">We do not just build software; we engineer performance alpha. Our infrastructure is designed to give you a massive edge in speed, reliability, and security.</p>
-                        
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
-                            <div class="flex gap-4">
-                                <i data-lucide="cpu" class="w-5 h-5 text-primary shrink-0"></i>
-                                <div>
-                                    <h4 class="font-bold text-sm mb-1">Autonomous AI</h4>
-                                    <p class="text-xs text-muted-foreground">Self-healing systems that detect failures and reroute traffic instantly.</p>
-                                </div>
-                            </div>
-                            <div class="flex gap-4">
-                                <i data-lucide="clock" class="w-5 h-5 text-primary shrink-0"></i>
-                                <div>
-                                    <h4 class="font-bold text-sm mb-1">24/7/365 Ops</h4>
-                                    <p class="text-xs text-muted-foreground">Uninterrupted server monitoring and incident response teams.</p>
-                                </div>
-                            </div>
-                            <div class="flex gap-4">
-                                <i data-lucide="layers" class="w-5 h-5 text-primary shrink-0"></i>
-                                <div>
-                                    <h4 class="font-bold text-sm mb-1">Scale To Zero</h4>
-                                    <p class="text-xs text-muted-foreground">Serverless architecture that scales up instantly and scales down to save costs.</p>
-                                </div>
-                            </div>
-                            <div class="flex gap-4">
-                                <i data-lucide="cloud" class="w-5 h-5 text-primary shrink-0"></i>
-                                <div>
-                                    <h4 class="font-bold text-sm mb-1">Cloud-Native</h4>
-                                    <p class="text-xs text-muted-foreground">Designed strictly for modern cloud environments (AWS, GCP, Azure).</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Right: Dashboard Mockup -->
-                    <div class="glass-card rounded-2xl p-6 md:p-8 relative overflow-hidden shadow-2xl border border-white/10">
-                        <div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl -mr-32 -mt-32 pointer-events-none"></div>
-                        
-                        <div class="flex justify-between items-end mb-6 border-b border-border/50 pb-4">
-                            <div>
-                                <p class="text-[10px] text-muted-foreground uppercase tracking-widest font-semibold mb-1">System Uptime (Global)</p>
-                                <h3 class="text-3xl font-bold tracking-tight">24/7/365</h3>
-                            </div>
-                            <div class="flex items-end gap-1 h-12">
-                                <!-- Fake Chart Bars -->
-                                <div class="w-2 bg-primary/40 rounded-t-sm" style="height: 40%"></div>
-                                <div class="w-2 bg-primary/40 rounded-t-sm" style="height: 60%"></div>
-                                <div class="w-2 bg-primary/60 rounded-t-sm" style="height: 50%"></div>
-                                <div class="w-2 bg-primary/60 rounded-t-sm" style="height: 80%"></div>
-                                <div class="w-2 bg-primary/80 rounded-t-sm" style="height: 70%"></div>
-                                <div class="w-2 bg-primary rounded-t-sm" style="height: 100%"></div>
-                                <div class="w-2 bg-primary rounded-t-sm" style="height: 90%"></div>
-                            </div>
-                        </div>
-
-                        <div class="flex items-center gap-2 text-[10px] text-primary font-bold uppercase tracking-widest mb-6">
-                            <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span></span>
-                            All Systems Operational
-                        </div>
-
-                        <div class="grid grid-cols-2 gap-4">
-                            <div class="bg-background border border-border p-4 rounded-lg">
-                                <p class="text-[10px] text-muted-foreground uppercase mb-1">P99 Latency</p>
-                                <p class="text-xl font-bold">12ms</p>
-                            </div>
-                            <div class="bg-background border border-border p-4 rounded-lg">
-                                <p class="text-[10px] text-muted-foreground uppercase mb-1">Active Requests</p>
-                                <p class="text-xl font-bold">2.4M/s</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Interactive Tech Section -->
-        <section class="py-20 md:py-32 bg-background relative">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <div class="mb-16">
-                    <p class="text-[10px] text-primary uppercase tracking-widest font-bold mb-3">Performance Multiplier</p>
-                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Visualize your <span class="text-primary text-glow">Performance Alpha.</span></h2>
-                    <p class="text-sm text-muted-foreground leading-relaxed max-w-2xl">Adjust the parameters below to see how HomiLab architecture scales compared to traditional monolithic legacy systems.</p>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-                    <!-- Controls -->
-                    <div class="space-y-8 flex flex-col justify-center">
-                        <div class="space-y-4">
-                            <div class="flex justify-between text-sm font-semibold">
-                                <span>Concurrent User Load</span>
-                                <span>500,000</span>
-                            </div>
-                            <input type="range" min="1" max="100" value="70">
-                        </div>
-                        <div class="space-y-4">
-                            <div class="flex justify-between text-sm font-semibold">
-                                <span>Database Sync Volume</span>
-                                <span>2.5 Petabytes</span>
-                            </div>
-                            <input type="range" min="1" max="100" value="50">
-                        </div>
-                        
-                        <div class="bg-primary/10 border border-primary/20 rounded-xl p-5 mt-6">
-                            <div class="flex items-center gap-3 mb-2">
-                                <i data-lucide="shield-check" class="w-5 h-5 text-primary"></i>
-                                <span class="text-sm font-bold">HomiLab Infrastructure Enabled</span>
-                            </div>
-                            <p class="text-xs text-muted-foreground">Auto-scaling clusters activated. Load balancers routing traffic dynamically.</p>
-                        </div>
-                    </div>
-
-                    <!-- Chart Mockup -->
-                    <div class="glass-card rounded-2xl p-6 md:p-8">
-                        <div class="flex items-center gap-2 mb-8">
-                            <i data-lucide="bar-chart-2" class="w-4 h-4 text-primary"></i>
-                            <h4 class="font-bold text-sm">Response Time Optimization</h4>
-                        </div>
-                        
-                        <!-- Bars -->
-                        <div class="flex items-end justify-around h-48 mb-8 pb-4 border-b border-border/50 relative">
-                            <!-- Baseline Bar -->
-                            <div class="w-16 md:w-24 bg-muted/50 rounded-t-md relative flex flex-col items-center justify-end" style="height: 90%;">
-                                <span class="text-xs text-muted-foreground font-bold mb-2">Legacy</span>
-                            </div>
-                            
-                            <!-- Optimized Bar -->
-                            <div class="w-16 md:w-24 bg-primary rounded-t-md relative flex flex-col items-center justify-end shadow-[0_0_15px_rgba(37,99,235,0.4)]" style="height: 15%;">
-                                <span class="text-xs text-white font-bold mb-2">HomiLab</span>
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-2 gap-4">
-                            <div class="bg-background border border-border p-4 rounded-lg">
-                                <p class="text-[10px] text-muted-foreground uppercase mb-1">New API Latency</p>
-                                <p class="text-xl font-bold text-primary">12ms</p>
-                            </div>
-                            <div class="bg-background border border-border p-4 rounded-lg">
-                                <p class="text-[10px] text-muted-foreground uppercase mb-1">Speed Increase</p>
-                                <p class="text-xl font-bold text-green-400">94%</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer id="contact" class="py-12 md:py-16 border-t border-border bg-card">
-        <div class="container mx-auto px-4 max-w-7xl">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-                <div class="md:col-span-1">
-                    <a href="/" class="flex items-center gap-2 mb-4">
-                        <div class="bg-primary p-1 rounded-md shrink-0">
-                            <i data-lucide="cpu" class="text-white w-4 h-4"></i>
-                        </div>
-                        <span class="text-lg font-bold tracking-tight text-foreground">HomiLab <span class="text-primary">AI</span></span>
-                    </a>
-                    <p class="text-xs text-muted-foreground leading-relaxed mb-6">Engineering high-performance enterprise systems and intelligent architectures.</p>
-                    <div class="flex gap-4">
-                        <a href="#" class="text-muted-foreground hover:text-primary transition-colors"><i data-lucide="github" class="w-4 h-4"></i></a>
-                        <a href="#" class="text-muted-foreground hover:text-primary transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
-                        <a href="#" class="text-muted-foreground hover:text-primary transition-colors"><i data-lucide="twitter" class="w-4 h-4"></i></a>
-                    </div>
-                </div>
-                
-                <div>
-                    <h4 class="font-bold text-sm mb-4">Company</h4>
-                    <ul class="space-y-3 text-xs text-muted-foreground">
-                        <li><a href="#" class="hover:text-primary transition-colors">About Us</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Blog</a></li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h4 class="font-bold text-sm mb-4">Services</h4>
-                    <ul class="space-y-3 text-xs text-muted-foreground">
-                        <li><a href="#" class="hover:text-primary transition-colors">Autonomous Agents</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Enterprise Cloud Ops</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Data Engineering</a></li>
-                        <li><a href="#" class="hover:text-primary transition-colors">Security Audits</a></li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h4 class="font-bold text-sm mb-4">Contact</h4>
-                    <ul class="space-y-3 text-xs text-muted-foreground">
-                        <li class="flex items-start gap-2">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5 mt-0.5 text-primary"></i> 
-                            <span>Regus Tower 1, Sector V<br/>Salt Lake, Kolkata, 700091</span>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <i data-lucide="mail" class="w-3.5 h-3.5 text-primary"></i> 
-                            <a href="mailto:hello@homilab.ai" class="hover:text-primary transition-colors">info@homilabsai.space</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="border-t border-border/50 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-                <p>© 2026 HomiLab AI Solutions PVT LTD.</p>
-                <div class="flex gap-6">
-                    <button onclick="openModal('privacyModal')" class="hover:text-primary hover:underline transition-all">Privacy Policy</button>
-                    <button onclick="openModal('termsModal')" class="hover:text-primary hover:underline transition-all">Terms of Service</button>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- ==================== MODALS ==================== -->
-
-    <!-- Privacy Policy Modal -->
-    <div id="privacyModal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
-        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModal('privacyModal')"></div>
-        <div class="relative bg-card border border-border rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col shadow-2xl transform scale-95 transition-transform duration-300" id="privacyModalContent">
-            <div class="p-5 md:p-6 border-b border-border/50 flex justify-between items-center bg-card rounded-t-2xl z-10">
-                <h3 class="text-xl font-bold text-foreground">Privacy Policy</h3>
-                <button onclick="closeModal('privacyModal')" class="text-muted-foreground hover:text-primary transition-colors bg-background border border-border rounded-lg p-1">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-            <div class="p-6 overflow-y-auto text-sm text-muted-foreground space-y-5 flex-1">
-                <p class="font-semibold text-foreground">Last Updated: June 2026</p>
-                <p>At HomiLab AI, we are committed to protecting your privacy and ensuring your enterprise data is handled securely.</p>
-                <h4 class="font-bold text-foreground text-base pt-2">1. Data Collection</h4>
-                <p>We collect technical specifications and contact information provided voluntarily during technical audits and inquiries.</p>
-                <h4 class="font-bold text-foreground text-base pt-2">2. Data Processing</h4>
-                <p>All data processed through our autonomous agents and cloud infrastructure remains strictly confidential and encrypted at rest and in transit.</p>
-                <h4 class="font-bold text-foreground text-base pt-2">3. Security</h4>
-                <p>We employ military-grade encryption and strict access controls. We do not sell or lease enterprise data under any circumstances.</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Terms Modal -->
-    <div id="termsModal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
-        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModal('termsModal')"></div>
-        <div class="relative bg-card border border-border rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col shadow-2xl transform scale-95 transition-transform duration-300" id="termsModalContent">
-            <div class="p-5 md:p-6 border-b border-border/50 flex justify-between items-center bg-card rounded-t-2xl z-10">
-                <h3 class="text-xl font-bold text-foreground">Terms of Service</h3>
-                <button onclick="closeModal('termsModal')" class="text-muted-foreground hover:text-primary transition-colors bg-background border border-border rounded-lg p-1">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-            <div class="p-6 overflow-y-auto text-sm text-muted-foreground space-y-5 flex-1">
-                <p class="font-semibold text-foreground">Last Updated: June 2026</p>
-                <p>By engaging with HomiLab AI Solutions PVT LTD, you agree to these terms.</p>
-                <h4 class="font-bold text-foreground text-base pt-2">1. Enterprise SLAs</h4>
-                <p>Uptime guarantees and latency metrics are governed by individual enterprise contracts. The 99.99% metric represents our standard tier architecture.</p>
-                <h4 class="font-bold text-foreground text-base pt-2">2. Intellectual Property</h4>
-                <p>Proprietary algorithms and infrastructure blueprints developed by HomiLab remain our intellectual property unless explicitly transferred via contract.</p>
-                <h4 class="font-bold text-foreground text-base pt-2">3. Liability</h4>
-                <p>HomiLab AI is not liable for data loss resulting from third-party cloud provider (AWS, GCP, Azure) outages outside of our direct control.</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- UI Scripts -->
-    <script>
-        lucide.createIcons();
-
-        // Mobile Menu
-        const btn = document.getElementById('menu-toggle');
-        const menu = document.getElementById('mobile-menu');
-        const icon = document.getElementById('menu-icon');
-        const links = document.querySelectorAll('.mobile-link');
-
-        btn.addEventListener('click', () => {
-            const isHidden = menu.classList.toggle('hidden');
-            icon.setAttribute('data-lucide', isHidden ? 'menu' : 'x');
-            lucide.createIcons();
-        });
-
-        links.forEach(link => link.addEventListener('click', () => {
-            menu.classList.add('hidden');
-            icon.setAttribute('data-lucide', 'menu');
-            lucide.createIcons();
-        }));
-
-        // Modals
-        function openModal(id) {
-            const modal = document.getElementById(id);
-            const content = document.getElementById(id + 'Content');
-            modal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-            requestAnimationFrame(() => {
-                modal.classList.remove('opacity-0');
-                content.classList.remove('scale-95');
-                content.classList.add('scale-100');
-            });
-        }
-
-        function closeModal(id) {
-            const modal = document.getElementById(id);
-            const content = document.getElementById(id + 'Content');
-            modal.classList.add('opacity-0');
-            content.classList.remove('scale-100');
-            content.classList.add('scale-95');
-            setTimeout(() => {
-                modal.classList.add('hidden');
-                document.body.style.overflow = ''; 
-            }, 300);
-        }
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === "Escape") {
-                if (!document.getElementById('privacyModal').classList.contains('hidden')) closeModal('privacyModal');
-                if (!document.getElementById('termsModal').classList.contains('hidden')) closeModal('termsModal');
-            }
-        });
-    </script>
+<script>
+var WA=""; // add your WhatsApp Business number with country code, e.g. "91XXXXXXXXXX"
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var per="s";
+$$(".c[data-n]").forEach(function(c){var n=+c.getAttribute("data-n"),d="";for(var k=1;k<=5;k++)d+='<i style="--d:'+k+'"'+(k<=n?' class="d"':"")+"></i>";
+ c.insertAdjacentHTML("afterbegin",'<div class="hd"><span class="sn">Step '+n+" · "+c.getAttribute("data-t")+'</span><div class="sb">'+d+"</div></div>")});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.3});$$(".c[data-n]").forEach(function(c){io.observe(c)})}else{$$(".c").forEach(function(c){c.classList.add("in")})}
+var rail=$("#rail"),secs=$$(".sec"),parts=$$(".hp"),apf=$("#apf"),hb=$("#hb"),tick=false,shown=false;
+function upd(){tick=false;var r=rail.getBoundingClientRect(),mid=innerHeight*.62,n=0;
+ rail.style.setProperty("--rp",Math.max(0,Math.min(r.height,mid-r.top))+"px");
+ secs.forEach(function(s){var on=s.getBoundingClientRect().top+26<mid;s.classList.toggle("on",on);if(on)n++});
+ parts.forEach(function(p,k){p.classList.toggle("l",k<n)});
+ $("#pg").style.strokeDashoffset=157*(1-n/5);hb.classList.toggle("full",n>=5);
+ var f=$("#s5").getBoundingClientRect(),sh=scrollY>innerHeight*.55&&f.top>innerHeight*.45;apf.classList.toggle("show",sh);if(sh&&!shown){shown=true;apf.classList.add("x");setTimeout(function(){apf.classList.remove("x")},3400)}}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);
+var P={s:{l:"salaried",c:"Salary credits",h:"Your salary sets one limit. Your property unlocks a bigger one.",k:["Property","CIBIL score","Salary credits"]},
+b:{l:"business owner",c:"Bank trail",h:"Skip the ITR maze. Let your property and bank trail speak.",k:["Property","CIBIL score","Bank trail","GST/ITR, if any"]},
+n:{l:"no income proof",c:"Bank trail",h:"No payslips? Good credit and an asset are enough to start.",k:["Property","CIBIL score","Bank trail"]}};
+function inr(n){return n>=1e7?"₹"+parseFloat((n/1e7).toFixed(2))+" crore":"₹"+Math.round(n/1e5)+" lakh"}
+var val=$("#val");
+function setPer(k){per=k;$("#hook").textContent=P[k].h;$("#n2l").textContent=P[k].c;$("#look").innerHTML=P[k].k.map(function(x){return"<span>"+x+"</span>"}).join("");
+ $$("#per button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-k")===k)});sum()}
+$$("#per button").forEach(function(b){b.onclick=function(){setPer(b.getAttribute("data-k"))}});
+function showVal(){var v=+val.value,f=(v-1e6)/99e6;$("#rg").style.strokeDashoffset=327*(1-Math.max(.04,f));$("#rt").textContent=inr(v);sum()}
+val.oninput=showVal;
+var m1=false;$("#go").onclick=function(){m1=!m1;$("#t-l").classList.toggle("on",m1);$("#t-a").classList.toggle("on",m1);
+ $("#jt").textContent=m1?"Month 1 live: loan and account started together":"Same month, side by side";$("#go").textContent=m1?"Reset":"Start Month 1"};
+var hs=[30,44,56,70,84,100],streak=0,bars=$("#bars");hs.forEach(function(){bars.appendChild(document.createElement("i"))});
+$("#rep").onclick=function(){streak=streak>=6?0:streak+1;
+ $$("#bars i").forEach(function(e,k){e.className=k<streak?"f":"";e.style.height=(k<streak?hs[k]:12)+"%"});
+ $("#sn").textContent=streak+"/6";$("#rep").textContent=streak>=6?"Start over":"Repay on time"};
+var mer=[0,0,0];
+$$("#ch button").forEach(function(b,k){b.onclick=function(){mer[k]=mer[k]?0:1;b.setAttribute("aria-pressed",!!mer[k]);$$("#mg i")[k].className=mer[k]?"f":"";
+ var m=mer[0]+mer[1]+mer[2];$("#emi").textContent=(3-m)+(m?1:0)}});
+function sum(){$("#sum").innerHTML="<span>"+P[per].l+"</span><span>"+inr(+val.value)+" property</span>";
+ var t="Hi HomiLab, I want to apply for the property loan journey. I am: "+P[per].l+". Property value about "+inr(+val.value)+".";
+ $$(".cta").forEach(function(a){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(t);a.target="_blank";a.rel="noopener"})}
+var sl=$("#sl"),kn=$("#kn"),fl=$("#fl"),drag=false,sx=0,mx=0,mv=0;
+function setX(x){kn.style.transform="translateX("+x+"px)";fl.style.width=(x+54)+"px"}
+function applyNow(){var u=document.querySelector(".cta").href,w=window.open(u,"_blank","noopener");if(!w)location.href=u;setTimeout(function(){setX(0)},900)}
+kn.addEventListener("pointerdown",function(e){drag=true;sx=e.clientX;mx=sl.clientWidth-58;mv=0;kn.setPointerCapture(e.pointerId);kn.style.transition="none";fl.style.transition="none"});
+kn.addEventListener("pointermove",function(e){if(!drag)return;mv=Math.max(mv,Math.abs(e.clientX-sx));setX(Math.max(0,Math.min(mx,e.clientX-sx)))});
+kn.addEventListener("pointerup",function(e){if(!drag)return;drag=false;kn.style.transition=fl.style.transition="";var x=Math.max(0,Math.min(mx,e.clientX-sx));if(mv<6||x>mx*.85){setX(mx);applyNow()}else setX(0)});
+kn.addEventListener("pointercancel",function(){drag=false;kn.style.transition=fl.style.transition="";setX(0)});
+sl.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();mx=sl.clientWidth-58;setX(mx);applyNow()}});
+function openD(id){var d=$("#"+id);if(d.showModal){d.showModal();document.body.classList.add("lock")}else d.setAttribute("open","")}
+$$("[data-open]").forEach(function(b){b.onclick=function(){openD(b.getAttribute("data-open"))}});
+$$("[data-close]").forEach(function(b){b.onclick=function(){b.closest("dialog").close()}});
+$$("dialog").forEach(function(d){d.addEventListener("click",function(e){if(e.target===d)d.close()});d.addEventListener("close",function(){document.body.classList.remove("lock")})});
+$("#yr").textContent=new Date().getFullYear();
+var cau=$("#cau");if("IntersectionObserver" in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}})},{threshold:.25}).observe(cau)}else cau.classList.add("in");
+setPer("s");showVal();upd();
+</script>
 </body>
 </html>
