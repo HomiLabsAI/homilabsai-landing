@@ -3,22 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HomiLab AI – Your home, decoded</title>
-<meta name="description" content="HomiLab AI helps salaried employees, business owners and people with low or no income proof explore loans against property. See your path in five steps.">
+<title>HomiLab AI – Own a property? Get a loan against it</title>
+<meta name="description" content="Own a flat, house, shop or land? HomiLab AI guides salaried people (₹13,000+ a month) and business owners step by step towards a loan against property. In English, Hindi and Bengali.">
 <meta name="theme-color" content="#03100f">
 <meta property="og:type" content="website">
-<meta property="og:title" content="HomiLab AI – Your home, decoded">
-<meta property="og:description" content="Salaried, self-employed or no income proof. HomiLab turns your property into a loan path.">
+<meta property="og:title" content="HomiLab AI – Own a property? Get a loan against it">
+<meta property="og:description" content="Salaried (₹13,000+ a month) or running a business? Put your property to work. Step-by-step guidance in English, Hindi and Bengali.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@400;600;700;800&display=swap">
 <style>
 :root{--bg:#03100f;--ink:#eafffb;--mut:#8fb5ae;--glass:rgba(255,255,255,.055);--bd:rgba(255,255,255,.13);--t1:#22e6c3;--t2:#0bb3a3;--gold:#f6c76b;--acc:#2ff0cd;--btnink:#012320;--orb:.5;--glow:rgba(34,230,195,.35);
---f:"Sora","Avenir Next","Segoe UI",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+--f:"Sora","Noto Sans Devanagari","Noto Sans Bengali","Avenir Next","Segoe UI",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f2faf8;--ink:#052a27;--mut:#4c7670;--glass:rgba(255,255,255,.82);--bd:rgba(6,95,86,.17);--t1:#12c4aa;--t2:#0a9a8c;--gold:#e5a52f;--acc:#0a7d72;--orb:.32;--glow:rgba(18,196,170,.3)}}
 :root[data-theme="light"]{--bg:#f2faf8;--ink:#052a27;--mut:#4c7670;--glass:rgba(255,255,255,.82);--bd:rgba(6,95,86,.17);--t1:#12c4aa;--t2:#0a9a8c;--gold:#e5a52f;--acc:#0a7d72;--orb:.32;--glow:rgba(18,196,170,.3)}
 html{background:var(--bg)}
 *,*::before,*::after{box-sizing:border-box}
+:lang(hi) *,:lang(bn) *{letter-spacing:0!important}
 body{margin:0;font:400 15.5px/1.55 var(--f);color:var(--ink);overflow-x:hidden;-webkit-text-size-adjust:100%}
+:lang(hi) body,:lang(bn) body{line-height:1.7}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(var(--bd) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
 .aur i{position:fixed;z-index:-1;border-radius:50%;filter:blur(70px);opacity:var(--orb);pointer-events:none;animation:fl 20s ease-in-out infinite alternate}
 .aur i:nth-child(1){width:340px;height:340px;left:-120px;top:-60px;background:var(--t1)}
@@ -27,16 +29,20 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 @keyframes fl{to{transform:translate(40px,50px) scale(1.12)}}
 .w{max-width:620px;margin:0 auto;padding:0 18px}
 h1,h2,p{margin:0}
-h1{font:800 clamp(2.2rem,10.5vw,3.6rem)/1.05 var(--f);letter-spacing:-.04em}
-h2{font:700 1.3rem/1.2 var(--f);letter-spacing:-.025em;margin-bottom:6px}
+h1{font:800 clamp(1.95rem,8.6vw,3.2rem)/1.1 var(--f);letter-spacing:-.035em}
+:lang(hi) h1,:lang(bn) h1{line-height:1.28}
+h2{font:700 1.3rem/1.25 var(--f);letter-spacing:-.025em;margin-bottom:6px}
 :focus-visible{outline:3px solid var(--t1);outline-offset:3px}
 button{font-family:var(--f);color:var(--ink)}
 .btn{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;background:linear-gradient(135deg,var(--t1),var(--t2));color:var(--btnink);font:700 1rem var(--f);border-radius:16px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px var(--glow)}
 .btn:active{transform:scale(.98)}
 .btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--t1);box-shadow:none;min-height:50px}
+.lg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--glass);border:1px solid var(--bd);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.lg button{min-height:40px;min-width:64px;padding:0 12px;border:0;border-radius:999px;background:none;font:600 .85rem var(--f);cursor:pointer;color:var(--mut)}
+.lg button[aria-pressed=true]{background:linear-gradient(135deg,var(--t1),var(--t2));color:var(--btnink);font-weight:700}
 .hero{min-height:90vh;min-height:90svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 0 20px}
-.logo{align-self:flex-start;font:800 1.1rem var(--f);letter-spacing:-.02em}
-.scene{width:min(90vw,350px);height:auto;margin:6px 0 4px;overflow:visible}
+.logo{align-self:flex-start;font:800 1.1rem var(--f);letter-spacing:-.02em;margin-bottom:12px}
+.scene{width:min(76vw,290px);height:auto;margin:10px 0 4px;overflow:visible}
 .scene .rg{transform-box:fill-box;transform-origin:center;animation:sp 60s linear infinite}
 .scene .rg.r{animation-direction:reverse;animation-duration:44s}
 @keyframes sp{to{transform:rotate(360deg)}}
@@ -49,20 +55,23 @@ button{font-family:var(--f);color:var(--ink)}
 .nd{animation:nd 3s ease-in-out infinite}
 @keyframes nd{50%{opacity:.35}}
 .nl{font:600 11px var(--f);fill:var(--mut);text-anchor:middle}
-.hero p{color:var(--mut);max-width:30ch;margin:12px 0 22px;font-size:1rem}
+.hero p{color:var(--mut);max-width:34ch;margin:12px 0 14px;font-size:1rem}
+.hp2{justify-content:center;margin-bottom:22px}
 .hero .btn{max-width:420px}
 .c{background:var(--glass);border:1px solid var(--bd);border-radius:24px;padding:20px;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
-.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
 .sn{font:700 .8rem var(--f);color:var(--acc)}
-.sb{display:flex;gap:4px;width:104px}
+.sb{display:flex;gap:4px;width:92px;flex:none}
 .sb i{flex:1;height:5px;border-radius:5px;background:var(--bd);position:relative;overflow:hidden}
 .sb i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--t1),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .45s calc(var(--d) * .14s)}
 .in .sb i.d::after{transform:scaleX(1)}
 .mut{color:var(--mut)}
-.seg3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 14px}
-.seg3 button{min-height:52px;padding:6px;background:none;border:1.5px solid var(--bd);border-radius:14px;font:600 .82rem/1.25 var(--f);cursor:pointer;transition:.25s}
-.seg3 button[aria-pressed=true]{border-color:var(--t1);background:color-mix(in srgb,var(--t1) 16%,transparent);box-shadow:0 0 20px var(--glow)}
-.hook{font:700 1.1rem/1.3 var(--f);letter-spacing:-.02em;margin-bottom:12px}
+.seg3{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:12px 0 14px}
+.pt{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.pt button{min-height:44px;padding:0 14px;background:none;border:1.5px solid var(--bd);border-radius:999px;font:600 .82rem var(--f);cursor:pointer;transition:.25s}
+.pt button[aria-pressed=true],.seg3 button[aria-pressed=true]{border-color:var(--t1);background:color-mix(in srgb,var(--t1) 16%,transparent);box-shadow:0 0 16px var(--glow)}
+.seg3 button{min-height:52px;padding:6px;background:none;border:1.5px solid var(--bd);border-radius:14px;font:600 .88rem/1.25 var(--f);cursor:pointer;transition:.25s}
+.hook{font:700 1.1rem/1.35 var(--f);letter-spacing:-.02em;margin-bottom:12px}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pills span{padding:6px 12px;border-radius:999px;border:1px solid var(--t1);background:color-mix(in srgb,var(--t1) 12%,transparent);font:600 .78rem var(--f)}
 .rail{position:relative;padding-left:34px;margin-top:26px}
@@ -107,6 +116,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .merge{display:flex;gap:6px;margin:14px 0 4px}
 .merge i{flex:1;height:18px;border-radius:9px;background:var(--bd);transition:.4s}
 .merge i.f{background:linear-gradient(90deg,var(--t1),var(--gold));box-shadow:0 0 14px var(--glow)}
+.cst{font:800 1rem var(--f);color:var(--acc)}
 .cap{font-size:.75rem;color:var(--mut);margin-bottom:12px}
 .small{font-size:.76rem;color:var(--mut);margin-top:10px}
 .apf{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;display:flex;align-items:center;height:62px;padding:0 19px;border-radius:31px;background:linear-gradient(135deg,var(--t1),var(--t2));color:var(--btnink);text-decoration:none;font:800 .92rem var(--f);box-shadow:0 8px 28px var(--glow);opacity:0;transform:scale(.6) translateY(24px);pointer-events:none;transition:opacity .4s,transform .4s}
@@ -114,26 +124,30 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 @keyframes pg{from{transform:scale(1);opacity:.8}to{transform:scale(1.45);opacity:0}}
 .apf svg{width:24px;height:24px;flex:none;stroke:var(--btnink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .apf span{max-width:0;margin-left:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .4s,margin .4s,opacity .3s}
-.apf.x span,.apf:hover span,.apf:focus-visible span{max-width:170px;margin-left:10px;opacity:1}
+.apf.x span,.apf:hover span,.apf:focus-visible span{max-width:230px;margin-left:10px;opacity:1}
+.apf.show{opacity:1;transform:none;pointer-events:auto}
 .sl{position:relative;height:60px;border-radius:30px;border:1.5px solid var(--t1);background:color-mix(in srgb,var(--t1) 10%,transparent);overflow:hidden;user-select:none;-webkit-user-select:none;margin-top:6px}
 .sl .fl{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--t1),var(--gold));opacity:.4;transition:width .3s}
-.sl-t{position:absolute;inset:0;display:grid;place-items:center;padding-left:54px;font:700 .9rem var(--f);color:var(--mut);pointer-events:none}
+.sl-t{position:absolute;inset:0;display:grid;place-items:center;padding-left:54px;font:700 .88rem var(--f);color:var(--mut);pointer-events:none;text-align:center}
 .kn{position:absolute;left:4px;top:4px;width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--t1),var(--t2));display:grid;place-items:center;cursor:grab;touch-action:none;box-shadow:0 0 18px var(--glow);transition:transform .3s}
 .kn svg{width:26px;height:26px;stroke:var(--btnink);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.apf.show{opacity:1;transform:none;pointer-events:auto}
-.ft{text-align:center;padding-top:6px}.ft b{display:block;font:800 1.15rem var(--f);letter-spacing:-.02em;color:var(--ink)}.bk{margin-top:6px;padding-top:26px;border-top:1px solid var(--bd)}.bk>span{display:block;margin-top:4px}
-.fl2{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin:14px 0 6px}
+footer{padding:18px 0 calc(96px + env(safe-area-inset-bottom,0px));font-size:.8rem;color:var(--mut)}
+.ft{text-align:center;padding-top:6px}.ft b{display:block;font:800 1.15rem var(--f);letter-spacing:-.02em;color:var(--ink)}
+.bk{margin-top:6px;padding-top:26px;border-top:1px solid var(--bd)}.bk>span{display:block;margin-top:4px}
+.bk .lg{margin-top:14px}
+.fl2{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin:10px 0 6px}
 .fl2 button{min-height:44px;padding:0 14px;background:none;border:0;color:var(--ink);font:600 .85rem var(--f);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--bd);cursor:pointer}
 .fl2 button:hover{text-decoration-color:var(--t1)}
 .cr{font-size:.74rem;color:var(--mut);margin:0}
-.how{margin-top:10px;margin-bottom:28px}
+.how{margin-top:6px;margin-bottom:28px}
+.why{margin-top:4px;margin-bottom:30px}.why>p{margin:2px 0 4px;font-size:.95rem}
 .hg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 .hg>div{padding:16px 14px;border:1px solid var(--bd);background:var(--glass);border-radius:18px}
 .hg>div:last-child{border-color:var(--gold)}
 .hg svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px;display:block}
-.hg b{display:block;font:700 .95rem var(--f)}
-.hg span{display:block;font-size:.8rem;color:var(--mut);margin-top:2px;line-height:1.4}
-.ct{text-align:left;font:800 1.55rem/1.1 var(--f);letter-spacing:-.03em;margin:26px 4px 6px;color:var(--ink)}
+.hg b{display:block;font:700 .95rem/1.3 var(--f)}
+.hg span{display:block;font-size:.8rem;color:var(--mut);margin-top:2px;line-height:1.5}
+.ct{text-align:left;font:800 1.55rem/1.15 var(--f);letter-spacing:-.03em;margin:26px 4px 6px;color:var(--ink)}
 .cs{text-align:left;margin:0 4px 14px;font-size:.88rem;color:var(--mut)}
 .cau{margin:0 0 20px;border-radius:22px;overflow:hidden;background:var(--glass);border:.5px solid var(--bd);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 14px 40px rgba(0,0,0,.16)}
 .r2{position:relative;display:flex;gap:14px;align-items:flex-start;padding:15px 16px;text-align:left;opacity:0;transform:translateY(12px);transition:opacity .7s calc(var(--i) * .12s),transform .7s calc(var(--i) * .12s) cubic-bezier(.2,.8,.2,1),background .2s}
@@ -142,34 +156,30 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .r2:active{background:color-mix(in srgb,var(--ink) 7%,transparent)}
 .ic{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;box-shadow:inset 0 .5px 0 rgba(255,255,255,.45),0 2px 8px rgba(0,0,0,.18)}
 .ic svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.cau .r2 b{display:block;font:600 .96rem/1.3 var(--f);letter-spacing:-.01em;color:var(--ink)}
-.cau .r2 span{display:block;font-size:.8rem;line-height:1.45;color:var(--mut);margin-top:3px}
-
-
+.cau .r2 b{display:block;font:600 .96rem/1.35 var(--f);letter-spacing:-.01em;color:var(--ink)}
+.cau .r2 span{display:block;font-size:.8rem;line-height:1.5;color:var(--mut);margin-top:3px}
 dialog{width:100%;max-width:640px;max-height:90vh;max-height:90dvh;margin:auto auto 0;padding:0;border:1px solid var(--bd);border-radius:24px 24px 0 0;background:var(--bg);color:var(--ink);overflow:hidden}
 dialog[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:rgba(2,12,11,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .dh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px 12px;border-bottom:1px solid var(--bd)}
 .dh h3{margin:0;font:700 1.1rem var(--f);letter-spacing:-.02em}
 .dx{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:none;font-size:1.05rem;cursor:pointer}
-.db{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 18px calc(26px + env(safe-area-inset-bottom,0px));font-size:.9rem;line-height:1.6}
+.db{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 18px calc(26px + env(safe-area-inset-bottom,0px));font-size:.9rem;line-height:1.65}
 .db h4{font:700 .95rem var(--f);margin:18px 0 4px;color:var(--acc)}
-.db p{margin:0 0 8px}.db ul{margin:0 0 8px;padding-left:20px}.db li{margin-bottom:4px}
-.db .up{color:var(--mut);font-size:.78rem}
+.db p{margin:0 0 8px}.db .up{color:var(--mut);font-size:.78rem}
 body.lock{overflow:hidden}
-@media (min-width:760px){dialog{margin:auto;border-radius:24px;max-height:80vh}}
-footer{padding:18px 0 calc(96px + env(safe-area-inset-bottom,0px));font-size:.8rem;color:var(--mut)}
-@media (min-width:760px){body{font-size:16.5px}.hero .btn{width:auto;padding:0 40px}}
+@media (min-width:760px){body{font-size:16.5px}.hero .btn{width:auto;padding:0 40px}dialog{margin:auto;border-radius:24px;max-height:80vh}}
 @media (prefers-reduced-motion:reduce){.aur i,.scene .rg,.pl,.nd{animation:none}.rv,.beam{animation:none}.beam{opacity:0}.apf::after{animation:none}*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="aur" aria-hidden="true"><i></i><i></i><i></i></div>
-<div class="hb" id="hb" role="img" aria-label="Your journey progress"><svg viewBox="0 0 56 56"><defs><radialGradient id="hgl"><stop offset="0" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--gold)" stop-opacity="0"/></radialGradient></defs><circle class="tr" cx="28" cy="28" r="25"/><circle class="pg" id="pg" cx="28" cy="28" r="25"/><circle class="gl" cx="28" cy="29" r="15" fill="url(#hgl)"/><g transform="translate(10 11) scale(.9)"><path class="hp" d="M5 33h30"/><path class="hp" d="M9 33V19h22v14"/><path class="hp" d="M17 33v-8h6v8M12.5 23.5h3M24.5 23.5h3"/><path class="hp" d="M4 20 20 6l16 14"/><path class="hp" d="M20 1v3M33 6l-2 2M7 6l2 2"/></g></svg></div>
+<div class="hb" id="hb" role="img" aria-label="Progress"><svg viewBox="0 0 56 56"><defs><radialGradient id="hgl"><stop offset="0" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--gold)" stop-opacity="0"/></radialGradient></defs><circle class="tr" cx="28" cy="28" r="25"/><circle class="pg" id="pg" cx="28" cy="28" r="25"/><circle class="gl" cx="28" cy="29" r="15" fill="url(#hgl)"/><g transform="translate(10 11) scale(.9)"><path class="hp" d="M5 33h30"/><path class="hp" d="M9 33V19h22v14"/><path class="hp" d="M17 33v-8h6v8M12.5 23.5h3M24.5 23.5h3"/><path class="hp" d="M4 20 20 6l16 14"/><path class="hp" d="M20 1v3M33 6l-2 2M7 6l2 2"/></g></svg></div>
 <main class="w">
 <header class="hero">
 <div class="logo">HomiLab AI</div>
-<svg class="scene" viewBox="0 0 320 300" role="img" aria-label="A house being scanned by a lab, with four signals feeding into it">
+<div class="lg" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="hi">हिन्दी</button><button data-l="bn">বাংলা</button></div>
+<svg class="scene" viewBox="0 0 320 300" role="img" aria-label="A property being checked, with four signals feeding into it">
 <defs>
 <linearGradient id="gl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--t1)" stop-opacity=".55"/><stop offset="1" stop-color="var(--gold)" stop-opacity=".55"/></linearGradient>
 <linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--t1)" stop-opacity="0"/><stop offset=".5" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--t1)" stop-opacity="0"/></linearGradient>
@@ -180,139 +190,294 @@ footer{padding:18px 0 calc(96px + env(safe-area-inset-bottom,0px));font-size:.8r
 <g stroke="var(--bd)" stroke-width="1.5"><line x1="50" y1="90" x2="160" y2="175"/><line x1="270" y1="90" x2="160" y2="175"/><line x1="50" y1="250" x2="160" y2="175"/><line x1="270" y1="250" x2="160" y2="175"/></g>
 <g stroke="var(--t1)" stroke-width="2.5" stroke-linecap="round" fill="none"><line class="pl" x1="50" y1="90" x2="160" y2="175"/><line class="pl" style="animation-delay:-.8s" x1="270" y1="90" x2="160" y2="175"/><line class="pl" style="animation-delay:-1.6s" x1="270" y1="250" x2="160" y2="175"/><line class="pl" style="animation-delay:-2.3s" x1="50" y1="250" x2="160" y2="175"/></g>
 <g fill="var(--bg)" stroke="var(--t1)" stroke-width="2"><circle class="nd" cx="50" cy="90" r="7"/><circle class="nd" style="animation-delay:-.7s" cx="270" cy="90" r="7"/><circle class="nd" style="animation-delay:-1.4s" cx="270" cy="250" r="7"/><circle class="nd" style="animation-delay:-2.1s" cx="50" cy="250" r="7"/></g>
-<text class="nl" x="50" y="70">Credit score</text><text class="nl" id="n2l" x="270" y="70">Salary credits</text><text class="nl" x="270" y="278">Title and papers</text><text class="nl" x="50" y="278">Existing EMIs</text>
+<text class="nl" x="50" y="70" data-t="nl1">Credit score</text><text class="nl" id="n2l" x="270" y="70"></text><text class="nl" x="270" y="278" data-t="nl3">Property papers</text><text class="nl" x="50" y="278" data-t="nl4">Monthly instalments</text>
 <g fill="none" stroke="var(--t1)" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round" opacity=".7"><path d="M80 150 160 80l80 70M95 140v110h130V140M145 250v-50h30v50"/><rect x="108" y="165" width="24" height="24"/><rect x="188" y="165" width="24" height="24"/></g>
 <g clip-path="url(#cp)" style="filter:drop-shadow(0 0 8px var(--glow))" stroke="var(--t1)" stroke-width="2.5" stroke-linejoin="round" fill="url(#gl)"><path d="M80 150 160 80l80 70z"/><path d="M95 140h130v110H95z"/><path d="M145 250v-50h30v50z" fill="var(--bg)"/><rect x="108" y="165" width="24" height="24" fill="var(--bg)"/><rect x="188" y="165" width="24" height="24" fill="var(--bg)"/></g>
 <line class="beam" x1="62" y1="270" x2="258" y2="270" stroke="url(#bm)" stroke-width="4" stroke-linecap="round" style="filter:drop-shadow(0 0 6px var(--gold))"/>
 </svg>
-<h1>Your home, decoded.</h1>
-<p>Salaried, self-employed or no income proof. HomiLab turns your property into a loan path.</p>
-<a class="btn" href="#who">See your path</a>
+<h1 data-t="h1">Own a property? Get a loan against it.</h1>
+<p data-t="sub">Flat, house, shop or land. If you earn a salary of ₹13,000 or more, or run a business, we make your path simple, step by step.</p>
+<div class="pills hp2"><span data-t="hp1">Salary ₹13,000+</span><span data-t="hp2">Business owners</span><span data-t="hp3">Flat · House · Shop · Land</span></div>
+<a class="btn" href="#how" data-t="seehow">See how it works</a>
 </header>
 
-<section class="c" id="who">
-<h2>Who’s applying?</h2>
-<div class="seg3" id="per"><button data-k="s" aria-pressed="true">Salaried</button><button data-k="b" aria-pressed="false">Business owner</button><button data-k="n" aria-pressed="false">No income proof</button></div>
+<section class="why" id="why"><h2 data-t="why_h">Your property is your advantage.</h2><p class="mut" data-t="why_s">Most people see a place to live or a plot of land. It can also be your key to a bigger, better loan.</p><div class="hg">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7M6 10v10h12V10M12 17v-5M9.5 14.2 12 11.7l2.5 2.5"/></svg><b data-t="w1t">Don’t let it sit idle</b><span data-t="w1d">A property sitting unused earns nothing. Used as security, it can help you borrow more.</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM11 12h10M18 12v3M21 12v2"/></svg><b data-t="w2t">You keep your property</b><span data-t="w2d">You don’t sell it. You keep owning and using it while you repay on time.</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7.5 6.5h.01M16.5 17.5h.01"/><circle cx="7.5" cy="7.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></svg><b data-t="w3t">Often lower interest</b><span data-t="w3d">Loans backed by property often cost less than loans with no security. The lender sets the final rate.</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h5v-5h5v-5h5V5h3"/></svg><b data-t="w4t">A path, not a gamble</b><span data-t="w4d">Start small, build your CIBIL, then merge your loans into one. Step by step.</span></div>
+</div><div class="small" style="margin:16px 0 8px" data-t="wbl">How it helps you</div><div class="pills"><span data-t="wb1">One monthly instalment</span><span data-t="wb2">Stronger CIBIL for future loans</span><span data-t="wb3">A bigger amount may be possible</span></div></section>
+
+<section class="how" id="how"><h2 data-t="howh">How we work</h2><div class="hg">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><b data-t="how1t">You share</b><span data-t="how1d">Tell us about yourself and your property on WhatsApp</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></svg><b data-t="how2t">We review</b><span data-t="how2d">Our team checks if your case is a good fit</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM9 12h6"/></svg><b data-t="how3t">We match</b><span data-t="how3d">We introduce you to banks and finance companies (NBFCs) that suit you</span></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg><b data-t="how4t">Lender decides</b><span data-t="how4d">The bank checks your property and papers, then approves</span></div>
+</div><p class="small" data-t="hown">We guide. The lender approves.</p></section>
+
+<section class="c in" id="who">
+<h2 data-t="whoh">Who’s applying?</h2>
+<div class="seg3" id="per"><button data-k="s" aria-pressed="true" data-t="who_s">Salaried</button><button data-k="b" aria-pressed="false" data-t="who_b">Business owner</button></div>
 <div class="hook" id="hook"></div>
-<div class="small" style="margin:0 0 8px">We look at</div>
+<div class="small" style="margin:0 0 8px" data-t="look">We look at</div>
 <div class="pills" id="look"></div>
+<p class="small" style="margin-top:12px" data-t="cibil">Credit score (CIBIL) shows how well you have repaid loans in the past.</p>
 </section>
 
 <div class="rail" id="rail">
-<section class="sec" id="s1"><div class="c" data-n="1" data-t="Property value">
-<h2>Know your property’s value.</h2>
+<section class="sec" id="s1"><div class="c" data-n="1">
+<div class="hd"><span class="sn" data-t="hd1">Step 1 · Your property</span></div>
+<h2 data-t="s1h">Tell us about your property.</h2>
+<p class="mut" data-t="s1sub">Flat, house, shop, land or unfurnished property. All of them count.</p>
+<div class="pt" id="pt" role="group"></div>
 <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="rgr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--t1)"/><stop offset="1" stop-color="var(--gold)"/></linearGradient></defs><circle cx="60" cy="60" r="52" stroke="var(--bd)"/><circle id="rg" cx="60" cy="60" r="52" stroke-dashoffset="327" transform="rotate(-90 60 60)"/><text id="rt" x="60" y="66"></text></svg>
-<label for="val">Drag to set your estimate</label>
+<label for="val" data-t="s1l">Drag to set your estimate</label>
 <input id="val" type="range" min="1000000" max="100000000" step="500000" value="10000000">
-<p class="small">Your estimate. The lender runs its own valuation.</p>
+<p class="small" data-t="s1n">Your own estimate. The lender will check the real value.</p>
 </div></section>
 
-<section class="sec" id="s2"><div class="c" data-n="2" data-t="Month 1">
-<h2>Month 1: loan and account, together.</h2>
-<div class="tiles"><div class="tile" id="t-l"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="12"/><path d="M13 18h10M18 13v10"/></svg><b>Small loan</b></div><div class="tile" id="t-a"><svg viewBox="0 0 36 36"><path d="M4 14 18 6l14 8M7 14v12M14 14v12M22 14v12M29 14v12M4 29h28"/></svg><b>Premium account</b></div></div>
-<div class="joint" id="jt">Same month, side by side</div>
-<button class="btn ghost" id="go">Start Month 1</button>
-<p class="small">The account opens with the partner bank, in your name.</p>
+<section class="sec" id="s2"><div class="c" data-n="2">
+<div class="hd"><span class="sn" data-t="hd2">Step 2 · Month 1</span></div>
+<h2 data-t="s2h">Month 1: a small loan and a bank account, together.</h2>
+<div class="tiles"><div class="tile" id="t-l"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="12"/><path d="M13 18h10M18 13v10"/></svg><b data-t="tl">Small loan</b></div><div class="tile" id="t-a"><svg viewBox="0 0 36 36"><path d="M4 14 18 6l14 8M7 14v12M14 14v12M22 14v12M29 14v12M4 29h28"/></svg><b data-t="ta">Premium account</b></div></div>
+<div class="joint" id="jt"></div>
+<button class="btn ghost" id="go"></button>
+<p class="small" data-t="s2n">The account opens with the partner bank, in your name.</p>
 </div></section>
 
-<section class="sec" id="s3"><div class="c" data-n="3" data-t="Build record">
-<div class="row"><h2>Build your record.</h2><span class="num" id="sn">0/6</span></div>
+<section class="sec" id="s3"><div class="c" data-n="3">
+<div class="hd"><span class="sn" data-t="hd3">Step 3 · One loan</span></div>
+<h2 data-t="s4h">Merge everything into one loan.</h2>
+<p class="mut" style="margin:6px 0 10px" data-t="s4tap">Tap a loan to take it over.</p>
+<div class="chips" id="ch"><button data-t="c1">Loan A</button><button data-t="c2">Loan B</button><button data-t="c3">Card</button></div>
+<div class="merge" id="mg"><i></i><i></i><i></i></div>
+<div class="cap" data-t="cap">Loan against property</div>
+<div class="row"><span class="mut" data-t="emil">Your monthly instalments (EMIs)</span><span class="num" id="emi">3</span></div>
+<p class="small" data-t="s4n">Amount, interest rate and time are decided by the lender.</p>
+</div></section>
+
+<section class="sec" id="s4"><div class="c" data-n="4">
+<div class="hd"><span class="sn" data-t="hd4">Step 4 · Build trust</span></div>
+<div class="row"><h2 data-t="s3h">Repay on time, build your CIBIL score.</h2><span class="num" id="sn">0/6</span></div>
 <div class="bars" id="bars"></div>
 <div class="ml"><span>M1</span><span>M2</span><span>M3</span><span>M4</span><span>M5</span><span>M6</span></div>
-<button class="btn ghost" id="rep">Repay on time</button>
-<p class="small">Each on-time month adds to your proof. Illustrative.</p>
+<div class="row" style="margin:2px 0 12px"><span class="mut" data-t="cl">Your CIBIL score</span><b class="cst" id="cst"></b></div>
+<button class="btn ghost" id="rep"></button>
+<p class="small" data-t="s3n">Paying on time builds trust and a strong CIBIL score, which helps with every loan you take in the future. Illustrative.</p>
 </div></section>
 
-<section class="sec" id="s4"><div class="c" data-n="4" data-t="One loan">
-<h2>Merge into one loan.</h2>
-<p class="mut" style="margin-bottom:10px">Tap a loan to take it over.</p>
-<div class="chips" id="ch"><button>Loan A</button><button>Loan B</button><button>Card</button></div>
-<div class="merge" id="mg"><i></i><i></i><i></i></div>
-<div class="cap">Loan against property</div>
-<div class="row"><span class="mut">Your EMIs</span><span class="num" id="emi">3</span></div>
-<p class="small">Amount, rate and tenure are the lender’s.</p>
-</div></section>
-
-<section class="sec" id="s5"><div class="c" data-n="5" data-t="Apply">
-<h2>Ready to apply?</h2>
+<section class="sec" id="s5"><div class="c" data-n="5">
+<div class="hd"><span class="sn" data-t="hd5">Step 5 · Apply</span></div>
+<h2 data-t="s5h">Ready to apply?</h2>
 <div class="pills" id="sum" style="margin:6px 0 14px"></div>
-<div class="sl" id="sl" role="button" tabindex="0" aria-label="Slide to apply on WhatsApp"><div class="fl" id="fl"></div><span class="sl-t">Slide to apply</span><div class="kn" id="kn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
-<p class="small">Opens WhatsApp with your details filled in.</p>
+<div class="sl" id="sl" role="button" tabindex="0"><div class="fl" id="fl"></div><span class="sl-t" data-t="slide">Slide to apply</span><div class="kn" id="kn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
+<p class="small" data-t="s5n">Opens WhatsApp with your details filled in.</p>
 </div></section>
 </div>
 </main>
-<section class="w how" id="how"><h2>How we work</h2><div class="hg">
-<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><b>You share</b><span>Your situation and property, on WhatsApp</span></div>
-<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></svg><b>We review</b><span>A relationship manager checks your fit</span></div>
-<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM9 12h6"/></svg><b>We match</b><span>Introduced to partner banks and NBFCs</span></div>
-<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg><b>Lender decides</b><span>Valuation, verification and approval</span></div>
-</div><p class="small">We guide. The lender approves.</p></section>
-<footer><div class="w ft"><h3 class="ct">Caution</h3><p class="cs">Please read before you apply.</p>
+<footer><div class="w ft">
+<h3 class="ct" data-t="cauh">Caution</h3><p class="cs" data-t="caus">Please read before you apply.</p>
 <div class="cau" id="cau">
-<div class="r2" style="--i:0"><div class="ic" style="background:linear-gradient(135deg,#2ee6c6,#0a9a8c)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg></div><div><b>Not a lender</b><span>We source loans for partner banks and NBFCs.</span></div></div>
-<div class="r2" style="--i:1"><div class="ic" style="background:linear-gradient(135deg,#ffd27a,#ee9f26)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.5l3 3 5-6"/></svg></div><div><b>The lender decides</b><span>Amount, rate and terms are set only by the lender. Figures here are illustrations, not offers.</span></div></div>
-<div class="r2" style="--i:2"><div class="ic" style="background:linear-gradient(135deg,#ff8f7e,#e5453b)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7M6 10v10h12V10M10 20v-5h4v5"/></svg></div><div><b>Your property secures it</b><span>A loan against property is secured by your property. Missed repayments put it at risk.</span></div></div>
-<div class="r2" style="--i:3"><div class="ic" style="background:linear-gradient(135deg,#34d399,#0d7a5f)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6zM9 12l2.2 2.2L15 10.5"/></svg></div><div><b>Stay safe</b><span>Never share OTPs, PINs or card details. Pay only through official channels confirmed in writing.</span></div></div>
+<div class="r2" style="--i:0"><div class="ic" style="background:linear-gradient(135deg,#2ee6c6,#0a9a8c)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg></div><div><b data-t="ca1t">Not a lender</b><span data-t="ca1d">We help you find loans from partner banks and NBFCs.</span></div></div>
+<div class="r2" style="--i:1"><div class="ic" style="background:linear-gradient(135deg,#ffd27a,#ee9f26)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.5l3 3 5-6"/></svg></div><div><b data-t="ca2t">The lender decides</b><span data-t="ca2d">Amount, interest rate and terms are set only by the lender. Figures here are examples, not offers.</span></div></div>
+<div class="r2" style="--i:2"><div class="ic" style="background:linear-gradient(135deg,#ff8f7e,#e5453b)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7M6 10v10h12V10M10 20v-5h4v5"/></svg></div><div><b data-t="ca3t">Your property secures it</b><span data-t="ca3d">A loan against property is secured by your property. If you miss repayments, the property is at risk.</span></div></div>
+<div class="r2" style="--i:3"><div class="ic" style="background:linear-gradient(135deg,#34d399,#0d7a5f)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6zM9 12l2.2 2.2L15 10.5"/></svg></div><div><b data-t="ca4t">Stay safe</b><span data-t="ca4d">Never share OTPs, PINs or card details. Pay only through official channels confirmed in writing.</span></div></div>
 </div>
-<div class="bk"><b>HomiLab AI</b><span>Your home. Our lab. Your next step.</span><div class="fl2"><button data-open="dp">Privacy Policy</button><button data-open="dt">Terms &amp; Conditions</button></div></div>
-<p class="cr">© <span id="yr">2026</span> HomiLab AI. All rights reserved.</p></div></footer>
-<dialog id="dp" aria-labelledby="dpt"><div class="dh"><h3 id="dpt">Privacy Policy</h3><button class="dx" data-close aria-label="Close">✕</button></div><div class="db">
-<p class="up">Last updated: December 2026</p>
-<p>HomiLab AI (“we”, “us”) respects your privacy. This policy explains what we collect when you use this website and how we handle it.</p>
-<h4>What we collect</h4>
-<p>This website has no accounts and does not itself store the values you enter in its widgets, such as your property value or your situation. Those stay in your browser. We receive information only when you choose to message us on WhatsApp. That message may include details pre-filled by this page (your situation and approximate property value) and anything else you choose to share.</p>
-<h4>How we use it</h4>
-<ul><li>To reply to your enquiry and guide you through the process</li><li>To connect you with partner banks or NBFCs when you ask us to</li><li>To meet legal and regulatory requirements</li></ul>
-<h4>Sharing</h4>
-<p>We share your details with a partner bank or NBFC only to process your enquiry, and only with your consent. We do not sell your personal data.</p>
-<h4>Sensitive information</h4>
-<p>Never share OTPs, PINs or card numbers with anyone, including us. Send documents only through the process your relationship manager confirms.</p>
-<h4>Third-party services</h4>
-<p>WhatsApp (Meta) handles messages under its own terms and privacy policy. This site loads fonts from Google Fonts, which may receive your IP address and device information. Our hosting platform may keep standard server logs.</p>
-<h4>Security and retention</h4>
-<p>We use reasonable safeguards, but no method of storage or transmission is completely secure. We keep your information only as long as needed for your enquiry and for legal or regulatory reasons.</p>
-<h4>Your rights</h4>
-<p>Under applicable Indian law, including the Digital Personal Data Protection Act, 2023, you may ask to access, correct or erase your personal data, or withdraw your consent. Message us on WhatsApp with your request.</p>
-<h4>Children</h4>
-<p>This website is for people aged 18 and over.</p>
-<h4>Changes</h4>
-<p>We may update this policy. The date above shows the latest version.</p>
-<h4>Contact</h4>
-<p>Message us on WhatsApp using the Apply button on this page.</p>
-</div></dialog>
-<dialog id="dt" aria-labelledby="dtt"><div class="dh"><h3 id="dtt">Terms &amp; Conditions</h3><button class="dx" data-close aria-label="Close">✕</button></div><div class="db">
-<p class="up">Last updated: December 2026</p>
-<h4>About us</h4>
-<p>HomiLab AI helps people explore property-backed loan options and connects them with partner banks and NBFCs. We are not a lender, and we do not sanction or disburse loans.</p>
-<h4>No offer or guarantee</h4>
-<p>Everything on this website, including the steps, sliders, charts and examples, is illustrative. Nothing here is an offer, commitment or guarantee of approval. Eligibility, loan amount, interest rate, tenure, fees and all other terms are decided only by the lender after its own checks, including property valuation and legal verification.</p>
-<h4>Your information</h4>
-<p>You agree to give accurate and complete information. False information may lead to rejection and legal consequences.</p>
-<h4>Fees and payments</h4>
-<p>Ask the lender or your relationship manager for full details of any fee before you agree to pay it. Pay only through official channels confirmed in writing, and never share OTPs or PINs.</p>
-<h4>Using the website</h4>
-<p>Use it lawfully and only for your own genuine enquiry. Do not copy, scrape, resell or interfere with it.</p>
-<h4>Intellectual property</h4>
-<p>The HomiLab AI name, logo, design and content belong to HomiLab AI. You may not use them without written permission.</p>
-<h4>Third-party services</h4>
-<p>Services such as WhatsApp are governed by their own terms. We are not responsible for them.</p>
-<h4>Limitation of liability</h4>
-<p>To the extent permitted by law, HomiLab AI is not liable for any loss arising from your use of this website or from a lender’s decision. The website is provided “as is”.</p>
-<h4>Changes</h4>
-<p>We may update these terms at any time. Continued use of the website means you accept the updated terms.</p>
-<h4>Governing law</h4>
-<p>These terms are governed by the laws of India. Courts at Kolkata have jurisdiction.</p>
-<h4>Contact</h4>
-<p>Message us on WhatsApp using the Apply button on this page.</p>
-</div></dialog>
-<a class="apf cta" id="apf" href="#" aria-label="Apply on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.5 12.5 12 9.5l3.5 3M9.6 12v3.4h4.8V12"/></svg><span>Apply on WhatsApp</span></a>
+<div class="bk"><b>HomiLab AI</b><span data-t="tag">Your home. Our lab. Your next step.</span>
+<div class="lg" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="hi">हिन्दी</button><button data-l="bn">বাংলা</button></div>
+<div class="fl2"><button data-open="dp" data-t="plink">Privacy Policy</button><button data-open="dt" data-t="tlink">Terms &amp; Conditions</button></div></div>
+<p class="cr">© <span id="yr">2026</span> HomiLab AI. <span data-t="rights">All rights reserved.</span></p>
+</div></footer>
+<a class="apf cta" id="apf" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.5 12.5 12 9.5l3.5 3M9.6 12v3.4h4.8V12"/></svg><span data-t="applywa">Apply on WhatsApp</span></a>
+<dialog id="dp" aria-labelledby="dpt"><div class="dh"><h3 id="dpt"></h3><button class="dx" data-close data-al="close">✕</button></div><div class="db" id="dpb"></div></dialog>
+<dialog id="dt" aria-labelledby="dtt"><div class="dh"><h3 id="dtt"></h3><button class="dx" data-close data-al="close">✕</button></div><div class="db" id="dtb"></div></dialog>
 
 <script>
 var WA=""; // add your WhatsApp Business number with country code, e.g. "91XXXXXXXXXX"
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
-var per="s";
+var T={
+en:{title:"HomiLab AI – Own a property? Get a loan against it",close:"Close",
+who_s:"Salaried",who_b:"Business owner",
+hook_s:"Your salary sets one limit. Your property unlocks a bigger one.",
+hook_b:"Skip the paperwork maze. Your property and bank activity speak for you.",
+n2_s:"Salary credits",n2_b:"Bank activity",
+look_s:["Property","Credit score (CIBIL)","Salary from ₹13,000/month"],
+look_b:["Property","Credit score (CIBIL)","Bank activity","GST or ITR, if any"],
+types:["Flat","House","Shop / office","Land","Unfurnished / other"],
+lakh:" lakh",crore:" crore",
+j1:"Same month, side by side",j2:"Month 1 started: loan and account together",g1:"Start Month 1",g2:"Reset",r1:"Repay on time",r2:"Start over",
+nspec:"not specified",st0:"Not started",st1:"Building",st2:"Growing",st3:"Strong",
+wa:"Hi HomiLab, I want to apply for a loan against my property. I am: {who}. Property: {type}, value about {val}.",
+priv:{t:"Privacy Policy",u:"Last updated: December 2026",s:[
+["What we collect","This website has no accounts and does not itself store what you enter in its widgets. That stays in your browser. We receive information only when you message us on WhatsApp. That message may include details this page pre-fills (your situation, property type and approximate value) and anything else you choose to share."],
+["How we use it","To reply to you, guide you, connect you with partner banks or NBFCs when you ask, and meet legal requirements."],
+["Sharing","We share your details with a partner bank or NBFC only to process your enquiry and only with your consent. We do not sell your personal data."],
+["Stay safe","Never share OTPs, PINs or card numbers with anyone, including us. Send documents only through the process your relationship manager confirms."],
+["Third-party services","WhatsApp (Meta) handles messages under its own policy. This site loads fonts from Google Fonts, which may see your IP address. Our hosting provider may keep standard server logs."],
+["Security and keeping data","We use reasonable safeguards, but nothing is completely secure. We keep information only as long as needed for your enquiry and for legal reasons."],
+["Your rights","Under Indian law, including the Digital Personal Data Protection Act, 2023, you can ask to see, correct or delete your data, or withdraw consent. Message us on WhatsApp."],
+["Children","This website is for people aged 18 and over."],
+["Contact and changes","Message us on WhatsApp using the Apply button on this page. We may update this policy; the date above shows the latest version."]]},
+terms:{t:"Terms & Conditions",u:"Last updated: December 2026",s:[
+["About us","HomiLab AI helps people explore loans against property and connects them with partner banks and NBFCs. We are not a lender and do not sanction or pay out loans."],
+["No offer or guarantee","Everything on this website is illustrative. Nothing here is an offer or a guarantee of approval. Eligibility, amount, interest rate, time period, fees and all terms are decided only by the lender after its own checks, including property valuation and legal verification."],
+["Your information","Give accurate and complete information. False information can lead to rejection and legal action."],
+["Fees and payments","Ask the lender or your relationship manager about any fee before you agree. Pay only through official channels confirmed in writing, and never share OTPs or PINs."],
+["Using the website","Use it lawfully for your own genuine enquiry. Do not copy, scrape, resell or interfere with it."],
+["Ownership","The HomiLab AI name, logo, design and content belong to HomiLab AI."],
+["Third-party services","Services like WhatsApp follow their own terms. We are not responsible for them."],
+["Liability","To the extent the law allows, HomiLab AI is not liable for loss from using this website or from a lender’s decision. The website is provided “as is”."],
+["Changes, law and contact","We may update these terms at any time. They are governed by the laws of India, and the courts at Kolkata have jurisdiction. To contact us, message us on WhatsApp using the Apply button on this page."]]}},
+hi:{title:"HomiLab AI – संपत्ति है? उस पर लोन पाएं",close:"बंद करें",
+h1:"संपत्ति है? उस पर लोन पाएं।",
+sub:"फ्लैट, मकान, दुकान या ज़मीन। अगर आपकी सैलरी ₹13,000 या उससे ज़्यादा है, या आप बिज़नेस करते हैं, तो हम कदम-दर-कदम आपका रास्ता आसान बनाते हैं।",
+hp1:"सैलरी ₹13,000+",hp2:"बिज़नेस वाले",hp3:"फ्लैट · मकान · दुकान · ज़मीन",seehow:"कैसे काम करता है देखें",
+nl1:"क्रेडिट स्कोर",nl3:"संपत्ति के कागज़",nl4:"मासिक किस्तें",
+howh:"हम कैसे काम करते हैं",
+how1t:"आप बताएं",how1d:"WhatsApp पर अपने और अपनी संपत्ति के बारे में बताएं",
+how2t:"हम जांचते हैं",how2d:"हमारी टीम देखती है कि आपका केस ठीक बैठता है या नहीं",
+how3t:"हम जोड़ते हैं",how3d:"आपके लिए सही बैंक और फाइनेंस कंपनी (NBFC) से मिलवाते हैं",
+how4t:"फैसला बैंक का",how4d:"बैंक संपत्ति और कागज़ जांचकर मंज़ूरी देता है",
+hown:"हम रास्ता दिखाते हैं। मंज़ूरी बैंक देता है।",
+why_h:"आपकी संपत्ति ही आपकी ताकत है।",why_s:"ज़्यादातर लोग इसे रहने की जगह या ज़मीन का टुकड़ा समझते हैं। यही आपके बड़े और बेहतर लोन की चाबी भी बन सकती है।",
+w1t:"इसे बेकार न पड़ा रहने दें",w1d:"बिना इस्तेमाल की संपत्ति कुछ नहीं कमाती। गारंटी के तौर पर इस्तेमाल हो तो यह ज़्यादा लोन पाने में मदद कर सकती है।",
+w2t:"संपत्ति आपकी ही रहती है",w2d:"आपको इसे बेचना नहीं पड़ता। समय पर किस्त भरते हुए आप इसके मालिक बने रहते हैं और इसका उपयोग करते हैं।",
+w3t:"अक्सर कम ब्याज",w3d:"संपत्ति के बदले मिलने वाले लोन अक्सर बिना गारंटी वाले लोन से सस्ते होते हैं। अंतिम दर बैंक तय करता है।",
+w4t:"रास्ता, कोई जुआ नहीं",w4d:"छोटे से शुरू करें, CIBIL बनाएं, फिर सारे लोन एक में जोड़ें। कदम-दर-कदम।",
+wbl:"इससे आपको क्या फ़ायदा",wb1:"एक ही मासिक किस्त",wb2:"भविष्य के लोन के लिए मज़बूत CIBIL",wb3:"बड़ी रकम संभव हो सकती है",
+whoh:"आवेदन कौन कर रहा है?",who_s:"नौकरीपेशा",who_b:"बिज़नेस मालिक",
+hook_s:"आपकी सैलरी एक सीमा तय करती है। आपकी संपत्ति बड़ी सीमा खोलती है।",
+hook_b:"कागज़ों के झंझट से बचें। आपकी संपत्ति और बैंक लेन-देन आपकी बात कहते हैं।",
+n2_s:"सैलरी जमा",n2_b:"बैंक लेन-देन",
+look:"हम इन बातों को देखते हैं",
+look_s:["संपत्ति","क्रेडिट स्कोर (CIBIL)","सैलरी ₹13,000/माह से"],
+look_b:["संपत्ति","क्रेडिट स्कोर (CIBIL)","बैंक लेन-देन","GST या ITR, अगर है"],
+cibil:"क्रेडिट स्कोर (CIBIL) बताता है कि आपने पहले के लोन कितनी अच्छी तरह चुकाए हैं।",
+hd1:"चरण 1 · आपकी संपत्ति",hd2:"चरण 2 · महीना 1",hd3:"चरण 3 · एक लोन",hd4:"चरण 4 · भरोसा बनाएं",hd5:"चरण 5 · आवेदन",
+s1h:"अपनी संपत्ति के बारे में बताएं।",s1sub:"फ्लैट, मकान, दुकान, ज़मीन या खाली संपत्ति। सब चलेंगी।",
+types:["फ्लैट","मकान","दुकान / ऑफिस","ज़मीन","खाली संपत्ति / अन्य"],
+lakh:" लाख",crore:" करोड़",
+s1l:"अंदाज़ा सेट करने के लिए खींचें",s1n:"यह आपका अपना अंदाज़ा है। असली कीमत बैंक जांचेगा।",
+s2h:"महीना 1: छोटा लोन और बैंक खाता, साथ-साथ।",tl:"छोटा लोन",ta:"प्रीमियम खाता",
+j1:"एक ही महीने में, साथ-साथ",j2:"महीना 1 शुरू: लोन और खाता एक साथ",g1:"महीना 1 शुरू करें",g2:"फिर से",
+s2n:"खाता साझेदार बैंक में आपके नाम से खुलता है।",
+s3h:"समय पर किस्त भरें, अपना CIBIL स्कोर बनाएं।",r1:"समय पर किस्त भरें",r2:"दोबारा शुरू करें",
+s3n:"समय पर किस्त भरने से भरोसा और मज़बूत CIBIL स्कोर बनता है, जो भविष्य के हर लोन में काम आता है। (उदाहरण)",
+s4h:"सब कुछ एक लोन में जोड़ें।",s4tap:"लोन पर टैप करें, वह नए लोन में समा जाएगा।",c1:"लोन A",c2:"लोन B",c3:"कार्ड",cap:"संपत्ति पर लोन",emil:"आपकी मासिक किस्तें (EMI)",
+s4n:"राशि, ब्याज दर और अवधि बैंक तय करता है।",
+s5h:"आवेदन के लिए तैयार?",slide:"स्लाइड करके आवेदन करें",s5n:"WhatsApp खुलेगा, आपकी जानकारी पहले से भरी होगी।",applywa:"WhatsApp पर आवेदन करें",
+nspec:"बताया नहीं",cl:"आपका CIBIL स्कोर",st0:"शुरू नहीं हुआ",st1:"बन रहा है",st2:"बढ़ रहा है",st3:"मज़बूत",
+wa:"नमस्ते HomiLab, मैं अपनी संपत्ति पर लोन के लिए आवेदन करना चाहता/चाहती हूं। मैं: {who}। संपत्ति: {type}, कीमत लगभग {val}।",
+cauh:"सावधानी",caus:"आवेदन से पहले कृपया पढ़ें।",
+ca1t:"हम लोन नहीं देते",ca1d:"हम साझेदार बैंकों और NBFC से लोन दिलाने में मदद करते हैं।",
+ca2t:"फैसला बैंक का",ca2d:"राशि, ब्याज दर और शर्तें सिर्फ़ बैंक तय करता है। यहां के आंकड़े उदाहरण हैं, ऑफ़र नहीं।",
+ca3t:"आपकी संपत्ति गारंटी है",ca3d:"संपत्ति पर लोन में आपकी संपत्ति गिरवी रहती है। किस्तें न चुकाने पर संपत्ति खतरे में पड़ सकती है।",
+ca4t:"सुरक्षित रहें",ca4d:"OTP, PIN या कार्ड की जानकारी किसी को न बताएं। भुगतान सिर्फ़ लिखित रूप से पुष्ट आधिकारिक माध्यम से करें।",
+tag:"आपका घर। हमारी लैब। आपका अगला कदम।",plink:"गोपनीयता नीति",tlink:"नियम और शर्तें",rights:"सर्वाधिकार सुरक्षित।",
+priv:{t:"गोपनीयता नीति",u:"अंतिम अपडेट: दिसंबर 2026",s:[
+["हम क्या जानकारी लेते हैं","इस वेबसाइट पर कोई अकाउंट नहीं है और विजेट में आप जो भरते हैं, उसे हम खुद सेव नहीं करते — वह आपके ब्राउज़र में ही रहता है। हमें जानकारी तभी मिलती है जब आप WhatsApp पर हमें संदेश भेजते हैं। उसमें यह पेज अपने आप आपकी स्थिति, संपत्ति का प्रकार और अंदाज़न कीमत भर सकता है, और वह सब जो आप खुद बताएं।"],
+["जानकारी का उपयोग","आपको जवाब देने, रास्ता बताने, आपके कहने पर साझेदार बैंक/NBFC से जोड़ने और कानूनी ज़रूरतें पूरी करने के लिए।"],
+["जानकारी साझा करना","आपकी जानकारी हम किसी साझेदार बैंक/NBFC को सिर्फ़ आपकी पूछताछ आगे बढ़ाने के लिए और आपकी सहमति से देते हैं। हम आपका निजी डेटा बेचते नहीं हैं।"],
+["सुरक्षित रहें","OTP, PIN या कार्ड नंबर किसी को न बताएं — हमें भी नहीं। दस्तावेज़ सिर्फ़ उसी तरीके से भेजें जो आपका रिलेशनशिप मैनेजर बताए।"],
+["तीसरे पक्ष की सेवाएं","WhatsApp (Meta) संदेशों को अपनी नीति के तहत संभालता है। यह साइट Google Fonts से फ़ॉन्ट लेती है, जिसे आपका IP पता दिख सकता है। हमारा होस्टिंग प्रदाता सामान्य सर्वर लॉग रख सकता है।"],
+["सुरक्षा और डेटा रखना","हम उचित सुरक्षा उपाय अपनाते हैं, पर कोई तरीका पूरी तरह सुरक्षित नहीं होता। जानकारी उतने समय ही रखते हैं जितनी आपकी पूछताछ और कानूनी ज़रूरतों के लिए चाहिए।"],
+["आपके अधिकार","भारतीय कानून, जिसमें डिजिटल पर्सनल डेटा प्रोटेक्शन एक्ट, 2023 भी शामिल है, के तहत आप अपना डेटा देखने, सुधारने या हटाने को कह सकते हैं, या सहमति वापस ले सकते हैं। WhatsApp पर हमें संदेश भेजें।"],
+["बच्चे","यह वेबसाइट 18 वर्ष और उससे ऊपर के लोगों के लिए है।"],
+["संपर्क और बदलाव","इस पेज के आवेदन बटन से WhatsApp पर हमें संदेश भेजें। हम यह नीति बदल सकते हैं; ऊपर की तारीख नवीनतम संस्करण बताती है।"]]},
+terms:{t:"नियम और शर्तें",u:"अंतिम अपडेट: दिसंबर 2026",s:[
+["हमारे बारे में","HomiLab AI लोगों को संपत्ति पर लोन के विकल्प समझने में मदद करता है और उन्हें साझेदार बैंकों व NBFC से जोड़ता है। हम ऋणदाता नहीं हैं; हम लोन मंज़ूर या वितरित नहीं करते।"],
+["कोई ऑफ़र या गारंटी नहीं","इस वेबसाइट पर सब कुछ उदाहरण के तौर पर है। यहां कुछ भी ऑफ़र या मंज़ूरी की गारंटी नहीं है। पात्रता, राशि, ब्याज दर, अवधि, शुल्क और सभी शर्तें सिर्फ़ ऋणदाता तय करता है, अपनी जांच के बाद — जिसमें संपत्ति का मूल्यांकन और कानूनी सत्यापन शामिल है।"],
+["आपकी जानकारी","सही और पूरी जानकारी दें। गलत जानकारी से आवेदन रद्द हो सकता है और कानूनी कार्रवाई हो सकती है।"],
+["शुल्क और भुगतान","कोई भी शुल्क देने से पहले ऋणदाता या अपने रिलेशनशिप मैनेजर से पूछ लें। भुगतान सिर्फ़ लिखित रूप से पुष्ट आधिकारिक माध्यम से करें, और OTP या PIN कभी साझा न करें।"],
+["वेबसाइट का उपयोग","इसे कानूनी तरीके से, अपनी असली पूछताछ के लिए इस्तेमाल करें। इसकी नकल, स्क्रैपिंग, पुनर्विक्रय या इसमें दखल न दें।"],
+["स्वामित्व","HomiLab AI का नाम, लोगो, डिज़ाइन और सामग्री HomiLab AI की है।"],
+["तीसरे पक्ष की सेवाएं","WhatsApp जैसी सेवाएं अपनी शर्तों पर चलती हैं। उनके लिए हम ज़िम्मेदार नहीं हैं।"],
+["ज़िम्मेदारी की सीमा","कानून जितनी अनुमति देता है, उस हद तक इस वेबसाइट के उपयोग या ऋणदाता के फैसले से हुए नुकसान के लिए HomiLab AI ज़िम्मेदार नहीं है। वेबसाइट “जैसी है” के आधार पर दी गई है।"],
+["बदलाव, कानून और संपर्क","हम ये शर्तें कभी भी बदल सकते हैं। ये भारत के कानूनों के अधीन हैं और कोलकाता की अदालतों का अधिकार क्षेत्र होगा। संपर्क के लिए इस पेज के आवेदन बटन से WhatsApp पर संदेश भेजें।"]]}},
+bn:{title:"HomiLab AI – সম্পত্তি আছে? তার ওপর লোন পান",close:"বন্ধ করুন",
+h1:"সম্পত্তি আছে? তার ওপর লোন পান।",
+sub:"ফ্ল্যাট, বাড়ি, দোকান বা জমি। আপনার বেতন ₹13,000 বা তার বেশি হলে, অথবা আপনি ব্যবসা করলে, আমরা ধাপে ধাপে আপনার পথ সহজ করি।",
+hp1:"বেতন ₹13,000+",hp2:"ব্যবসায়ীরাও",hp3:"ফ্ল্যাট · বাড়ি · দোকান · জমি",seehow:"কীভাবে কাজ করে দেখুন",
+nl1:"ক্রেডিট স্কোর",nl3:"সম্পত্তির কাগজ",nl4:"মাসিক কিস্তি",
+howh:"আমরা কীভাবে কাজ করি",
+how1t:"আপনি জানান",how1d:"WhatsApp-এ নিজের ও সম্পত্তির কথা জানান",
+how2t:"আমরা যাচাই করি",how2d:"আমাদের টিম দেখে আপনার কেসটি মানানসই কি না",
+how3t:"আমরা মেলাই",how3d:"আপনার জন্য উপযুক্ত ব্যাংক ও ফাইন্যান্স কোম্পানির (NBFC) সঙ্গে পরিচয় করিয়ে দিই",
+how4t:"সিদ্ধান্ত ঋণদাতার",how4d:"ব্যাংক সম্পত্তি ও কাগজ যাচাই করে অনুমোদন দেয়",
+hown:"আমরা পথ দেখাই। অনুমোদন দেয় ঋণদাতা।",
+why_h:"আপনার সম্পত্তিই আপনার শক্তি।",why_s:"বেশিরভাগ মানুষ একে থাকার জায়গা বা এক টুকরো জমি ভাবে। এটিই আপনার বড় ও ভালো লোনের চাবিও হতে পারে।",
+w1t:"একে অলস পড়ে থাকতে দেবেন না",w1d:"অব্যবহৃত সম্পত্তি কিছুই আয় করে না। জামানত হিসেবে ব্যবহার করলে বেশি লোন পেতে সাহায্য করতে পারে।",
+w2t:"সম্পত্তি আপনারই থাকে",w2d:"বিক্রি করতে হয় না। সময়মতো কিস্তি দিলে আপনি মালিক থাকেন এবং ব্যবহারও করতে পারেন।",
+w3t:"প্রায়ই কম সুদ",w3d:"সম্পত্তির জামানতে লোন প্রায়ই জামানতহীন লোনের চেয়ে কম খরচের হয়। চূড়ান্ত হার ঋণদাতা ঠিক করে।",
+w4t:"পথ, জুয়া নয়",w4d:"ছোট থেকে শুরু করুন, CIBIL গড়ুন, তারপর সব লোন এক করুন। ধাপে ধাপে।",
+wbl:"এতে আপনার কী লাভ",wb1:"একটিই মাসিক কিস্তি",wb2:"ভবিষ্যৎ লোনের জন্য শক্তিশালী CIBIL",wb3:"বড় অঙ্ক সম্ভব হতে পারে",
+whoh:"কে আবেদন করছেন?",who_s:"চাকরিজীবী",who_b:"ব্যবসায়ী",
+hook_s:"আপনার বেতন একটি সীমা ঠিক করে। আপনার সম্পত্তি বড় সীমা খুলে দেয়।",
+hook_b:"কাগজের ঝামেলা এড়ান। আপনার সম্পত্তি ও ব্যাংক লেনদেনই আপনার হয়ে কথা বলবে।",
+n2_s:"বেতন জমা",n2_b:"ব্যাংক লেনদেন",
+look:"আমরা যা দেখি",
+look_s:["সম্পত্তি","ক্রেডিট স্কোর (CIBIL)","বেতন মাসে ₹13,000 থেকে"],
+look_b:["সম্পত্তি","ক্রেডিট স্কোর (CIBIL)","ব্যাংক লেনদেন","GST বা ITR, থাকলে"],
+cibil:"ক্রেডিট স্কোর (CIBIL) দেখায় আপনি আগের লোন কতটা ভালোভাবে শোধ করেছেন।",
+hd1:"ধাপ 1 · আপনার সম্পত্তি",hd2:"ধাপ 2 · মাস 1",hd3:"ধাপ 3 · একটি লোন",hd4:"ধাপ 4 · বিশ্বাস গড়ুন",hd5:"ধাপ 5 · আবেদন",
+s1h:"আপনার সম্পত্তির কথা জানান।",s1sub:"ফ্ল্যাট, বাড়ি, দোকান, জমি বা ফাঁকা সম্পত্তি। সবই চলবে।",
+types:["ফ্ল্যাট","বাড়ি","দোকান / অফিস","জমি","ফাঁকা সম্পত্তি / অন্য"],
+lakh:" লক্ষ",crore:" কোটি",
+s1l:"আনুমানিক দাম ঠিক করতে টানুন",s1n:"এটি আপনার নিজের আন্দাজ। আসল দাম ঋণদাতা যাচাই করবে।",
+s2h:"মাস 1: ছোট লোন ও ব্যাংক অ্যাকাউন্ট, একসাথে।",tl:"ছোট লোন",ta:"প্রিমিয়াম অ্যাকাউন্ট",
+j1:"একই মাসে, পাশাপাশি",j2:"মাস 1 শুরু: লোন ও অ্যাকাউন্ট একসাথে",g1:"মাস 1 শুরু করুন",g2:"আবার",
+s2n:"অ্যাকাউন্টটি পার্টনার ব্যাংকে আপনার নামে খোলা হয়।",
+s3h:"সময়মতো কিস্তি দিন, আপনার CIBIL স্কোর গড়ুন।",r1:"সময়মতো কিস্তি দিন",r2:"আবার শুরু করুন",
+s3n:"সময়মতো কিস্তি দিলে বিশ্বাস ও শক্তিশালী CIBIL স্কোর তৈরি হয়, যা ভবিষ্যতের প্রতিটি লোনে কাজে আসে। (উদাহরণ)",
+s4h:"সবকিছু একটি লোনে মেলান।",s4tap:"লোনে ট্যাপ করুন, সেটি নতুন লোনে মিশে যাবে।",c1:"লোন A",c2:"লোন B",c3:"কার্ড",cap:"সম্পত্তির ওপর লোন",emil:"আপনার মাসিক কিস্তি (EMI)",
+s4n:"টাকার পরিমাণ, সুদের হার ও মেয়াদ ঋণদাতা ঠিক করে।",
+s5h:"আবেদনের জন্য তৈরি?",slide:"স্লাইড করে আবেদন করুন",s5n:"WhatsApp খুলবে, আপনার তথ্য আগে থেকেই ভরা থাকবে।",applywa:"WhatsApp-এ আবেদন করুন",
+nspec:"জানানো হয়নি",cl:"আপনার CIBIL স্কোর",st0:"শুরু হয়নি",st1:"গড়ে উঠছে",st2:"বাড়ছে",st3:"শক্তিশালী",
+wa:"নমস্কার HomiLab, আমি আমার সম্পত্তির ওপর লোনের জন্য আবেদন করতে চাই। আমি: {who}। সম্পত্তি: {type}, দাম প্রায় {val}।",
+cauh:"সতর্কতা",caus:"আবেদনের আগে অনুগ্রহ করে পড়ুন।",
+ca1t:"আমরা ঋণদাতা নই",ca1d:"আমরা পার্টনার ব্যাংক ও NBFC-র লোন পেতে সাহায্য করি।",
+ca2t:"সিদ্ধান্ত ঋণদাতার",ca2d:"টাকার পরিমাণ, সুদের হার ও শর্ত শুধু ঋণদাতা ঠিক করে। এখানকার সংখ্যা উদাহরণ, অফার নয়।",
+ca3t:"আপনার সম্পত্তি জামানত",ca3d:"সম্পত্তির ওপর লোনে আপনার সম্পত্তি জামানত থাকে। কিস্তি না দিলে সম্পত্তি ঝুঁকিতে পড়তে পারে।",
+ca4t:"নিরাপদ থাকুন",ca4d:"OTP, PIN বা কার্ডের তথ্য কাউকে দেবেন না। লিখিতভাবে নিশ্চিত অফিসিয়াল মাধ্যমেই টাকা দিন।",
+tag:"আপনার বাড়ি। আমাদের ল্যাব। আপনার পরের ধাপ।",plink:"গোপনীয়তা নীতি",tlink:"শর্তাবলি",rights:"সর্বস্বত্ব সংরক্ষিত।",
+priv:{t:"গোপনীয়তা নীতি",u:"সর্বশেষ হালনাগাদ: ডিসেম্বর 2026",s:[
+["আমরা কী তথ্য নিই","এই ওয়েবসাইটে কোনো অ্যাকাউন্ট নেই এবং উইজেটে আপনি যা লেখেন তা আমরা নিজে সংরক্ষণ করি না — তা আপনার ব্রাউজারেই থাকে। আপনি WhatsApp-এ বার্তা পাঠালে তবেই আমরা তথ্য পাই। তাতে এই পেজ নিজে থেকে আপনার অবস্থা, সম্পত্তির ধরন ও আনুমানিক দাম ভরে দিতে পারে, আর আপনি যা নিজে জানান তা-ও থাকে।"],
+["তথ্য কীভাবে ব্যবহার করি","আপনাকে উত্তর দিতে, পথ দেখাতে, আপনি চাইলে পার্টনার ব্যাংক/NBFC-র সঙ্গে যুক্ত করতে এবং আইনি প্রয়োজন মেটাতে।"],
+["তথ্য শেয়ার","আপনার তথ্য আমরা পার্টনার ব্যাংক/NBFC-কে শুধু আপনার অনুসন্ধান এগিয়ে নিতে এবং আপনার সম্মতিতে দিই। আমরা আপনার ব্যক্তিগত তথ্য বিক্রি করি না।"],
+["নিরাপদ থাকুন","OTP, PIN বা কার্ড নম্বর কাউকে দেবেন না — আমাদেরও না। নথি শুধু সেই পদ্ধতিতেই পাঠান যা আপনার রিলেশনশিপ ম্যানেজার জানাবেন।"],
+["তৃতীয় পক্ষের পরিষেবা","WhatsApp (Meta) বার্তা তাদের নিজস্ব নীতিতে সামলায়। এই সাইট Google Fonts থেকে ফন্ট নেয়, যারা আপনার IP ঠিকানা দেখতে পারে। আমাদের হোস্টিং প্রদানকারী সাধারণ সার্ভার লগ রাখতে পারে।"],
+["নিরাপত্তা ও তথ্য সংরক্ষণ","আমরা যুক্তিসংগত নিরাপত্তা ব্যবস্থা নিই, কিন্তু কোনো পদ্ধতিই সম্পূর্ণ নিরাপদ নয়। আপনার অনুসন্ধান ও আইনি প্রয়োজনে যতটা দরকার, ততদিনই তথ্য রাখি।"],
+["আপনার অধিকার","ভারতীয় আইন, ডিজিটাল পার্সোনাল ডেটা প্রোটেকশন অ্যাক্ট, 2023 সহ, অনুযায়ী আপনি আপনার তথ্য দেখতে, শোধরাতে বা মুছতে বলতে পারেন, কিংবা সম্মতি প্রত্যাহার করতে পারেন। WhatsApp-এ আমাদের বার্তা পাঠান।"],
+["শিশু","এই ওয়েবসাইট 18 বছর বা তার বেশি বয়সীদের জন্য।"],
+["যোগাযোগ ও পরিবর্তন","এই পেজের আবেদন বোতাম দিয়ে WhatsApp-এ বার্তা পাঠান। আমরা এই নীতি বদলাতে পারি; ওপরের তারিখ সর্বশেষ সংস্করণ বোঝায়।"]]},
+terms:{t:"শর্তাবলি",u:"সর্বশেষ হালনাগাদ: ডিসেম্বর 2026",s:[
+["আমাদের সম্পর্কে","HomiLab AI মানুষকে সম্পত্তির ওপর লোনের বিকল্প বুঝতে সাহায্য করে এবং পার্টনার ব্যাংক ও NBFC-র সঙ্গে যুক্ত করে। আমরা ঋণদাতা নই; আমরা লোন মঞ্জুর বা বিতরণ করি না।"],
+["কোনো অফার বা গ্যারান্টি নয়","এই ওয়েবসাইটের সবকিছু উদাহরণমাত্র। এখানে কিছুই অফার বা অনুমোদনের গ্যারান্টি নয়। যোগ্যতা, টাকার পরিমাণ, সুদের হার, মেয়াদ, ফি ও সব শর্ত শুধু ঋণদাতা ঠিক করে, নিজস্ব যাচাইয়ের পর — যার মধ্যে সম্পত্তির মূল্যায়ন ও আইনি যাচাই আছে।"],
+["আপনার তথ্য","সঠিক ও সম্পূর্ণ তথ্য দিন। ভুল তথ্য দিলে আবেদন বাতিল হতে পারে এবং আইনি ব্যবস্থা নেওয়া হতে পারে।"],
+["ফি ও পেমেন্ট","কোনো ফি দেওয়ার আগে ঋণদাতা বা আপনার রিলেশনশিপ ম্যানেজারকে জিজ্ঞাসা করুন। লিখিতভাবে নিশ্চিত অফিসিয়াল মাধ্যমেই টাকা দিন, আর OTP বা PIN কখনো কাউকে দেবেন না।"],
+["ওয়েবসাইট ব্যবহার","আইনসম্মতভাবে, নিজের সত্যিকারের অনুসন্ধানের জন্য ব্যবহার করুন। এটি কপি, স্ক্র্যাপ, পুনর্বিক্রয় বা এতে হস্তক্ষেপ করবেন না।"],
+["মালিকানা","HomiLab AI-এর নাম, লোগো, ডিজাইন ও কনটেন্ট HomiLab AI-এর।"],
+["তৃতীয় পক্ষের পরিষেবা","WhatsApp-এর মতো পরিষেবা নিজেদের শর্তে চলে। সেগুলোর দায় আমাদের নয়।"],
+["দায়ের সীমা","আইন যতটা অনুমতি দেয়, এই ওয়েবসাইট ব্যবহার বা ঋণদাতার সিদ্ধান্তের ফলে ক্ষতির জন্য HomiLab AI দায়ী নয়। ওয়েবসাইটটি “যেমন আছে” ভিত্তিতে দেওয়া।"],
+["পরিবর্তন, আইন ও যোগাযোগ","আমরা যেকোনো সময় এই শর্ত বদলাতে পারি। এগুলো ভারতের আইন দ্বারা পরিচালিত এবং কলকাতার আদালতের এখতিয়ার থাকবে। যোগাযোগের জন্য এই পেজের আবেদন বোতাম দিয়ে WhatsApp-এ বার্তা পাঠান।"]]}}
+};
+$$("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(!(k in T.en))T.en[k]=el.textContent});
+var L="en",per="s",ptype=-1,m1=false,streak=0,mer=[0,0,0],val=$("#val");
+function t(k){var v=T[L]&&T[L][k];return v!==undefined?v:T.en[k]}
+function inr(n){return n>=1e7?"₹"+parseFloat((n/1e7).toFixed(2))+t("crore"):"₹"+Math.round(n/1e5)+t("lakh")}
+function apply(){
+ document.documentElement.lang=L;document.title=t("title");
+ $$("[data-t]").forEach(function(el){el.textContent=t(el.getAttribute("data-t"))});
+ $$("[data-al]").forEach(function(el){el.setAttribute("aria-label",t(el.getAttribute("data-al")))});
+ $$(".lg button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===L)});
+ setPer(per);buildTypes();showVal();renderGo();renderRep();modals();
+}
+function setL(l){L=l;try{localStorage.setItem("hl-lang",l)}catch(e){}apply()}
+$$(".lg button").forEach(function(b){b.onclick=function(){setL(b.getAttribute("data-l"))}});
+function modals(){[["dp","priv"],["dt","terms"]].forEach(function(p){var d=t(p[1]);$("#"+p[0]+"t").textContent=d.t;
+ $("#"+p[0]+"b").innerHTML='<p class="up">'+d.u+"</p>"+d.s.map(function(x){return"<h4>"+x[0]+"</h4><p>"+x[1]+"</p>"}).join("")})}
 $$(".c[data-n]").forEach(function(c){var n=+c.getAttribute("data-n"),d="";for(var k=1;k<=5;k++)d+='<i style="--d:'+k+'"'+(k<=n?' class="d"':"")+"></i>";
- c.insertAdjacentHTML("afterbegin",'<div class="hd"><span class="sn">Step '+n+" · "+c.getAttribute("data-t")+'</span><div class="sb">'+d+"</div></div>")});
+ c.querySelector(".hd").insertAdjacentHTML("beforeend",'<div class="sb">'+d+"</div>")});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.3});$$(".c[data-n]").forEach(function(c){io.observe(c)})}else{$$(".c").forEach(function(c){c.classList.add("in")})}
 var rail=$("#rail"),secs=$$(".sec"),parts=$$(".hp"),apf=$("#apf"),hb=$("#hb"),tick=false,shown=false;
 function upd(){tick=false;var r=rail.getBoundingClientRect(),mid=innerHeight*.62,n=0;
@@ -322,28 +487,27 @@ function upd(){tick=false;var r=rail.getBoundingClientRect(),mid=innerHeight*.62
  $("#pg").style.strokeDashoffset=157*(1-n/5);hb.classList.toggle("full",n>=5);
  var f=$("#s5").getBoundingClientRect(),sh=scrollY>innerHeight*.55&&f.top>innerHeight*.45;apf.classList.toggle("show",sh);if(sh&&!shown){shown=true;apf.classList.add("x");setTimeout(function(){apf.classList.remove("x")},3400)}}
 addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);
-var P={s:{l:"salaried",c:"Salary credits",h:"Your salary sets one limit. Your property unlocks a bigger one.",k:["Property","CIBIL score","Salary credits"]},
-b:{l:"business owner",c:"Bank trail",h:"Skip the ITR maze. Let your property and bank trail speak.",k:["Property","CIBIL score","Bank trail","GST/ITR, if any"]},
-n:{l:"no income proof",c:"Bank trail",h:"No payslips? Good credit and an asset are enough to start.",k:["Property","CIBIL score","Bank trail"]}};
-function inr(n){return n>=1e7?"₹"+parseFloat((n/1e7).toFixed(2))+" crore":"₹"+Math.round(n/1e5)+" lakh"}
-var val=$("#val");
-function setPer(k){per=k;$("#hook").textContent=P[k].h;$("#n2l").textContent=P[k].c;$("#look").innerHTML=P[k].k.map(function(x){return"<span>"+x+"</span>"}).join("");
+function setPer(k){per=k;$("#hook").textContent=t("hook_"+k);$("#n2l").textContent=t("n2_"+k);
+ $("#look").innerHTML=t("look_"+k).map(function(x){return"<span>"+x+"</span>"}).join("");
  $$("#per button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-k")===k)});sum()}
 $$("#per button").forEach(function(b){b.onclick=function(){setPer(b.getAttribute("data-k"))}});
+function buildTypes(){var box=$("#pt");box.innerHTML="";t("types").forEach(function(n,i){var b=document.createElement("button");b.textContent=n;b.setAttribute("aria-pressed",i===ptype);
+ b.onclick=function(){ptype=ptype===i?-1:i;buildTypes();sum()};box.appendChild(b)})}
 function showVal(){var v=+val.value,f=(v-1e6)/99e6;$("#rg").style.strokeDashoffset=327*(1-Math.max(.04,f));$("#rt").textContent=inr(v);sum()}
 val.oninput=showVal;
-var m1=false;$("#go").onclick=function(){m1=!m1;$("#t-l").classList.toggle("on",m1);$("#t-a").classList.toggle("on",m1);
- $("#jt").textContent=m1?"Month 1 live: loan and account started together":"Same month, side by side";$("#go").textContent=m1?"Reset":"Start Month 1"};
-var hs=[30,44,56,70,84,100],streak=0,bars=$("#bars");hs.forEach(function(){bars.appendChild(document.createElement("i"))});
+function renderGo(){$("#jt").textContent=t(m1?"j2":"j1");$("#go").textContent=t(m1?"g2":"g1")}
+function renderRep(){$("#rep").textContent=t(streak>=6?"r2":"r1");var lv=streak<=0?0:streak<3?1:streak<6?2:3;$("#cst").textContent=t("st"+lv)}
+$("#go").onclick=function(){m1=!m1;$("#t-l").classList.toggle("on",m1);$("#t-a").classList.toggle("on",m1);renderGo()};
+var hs=[30,44,56,70,84,100],bars=$("#bars");hs.forEach(function(){bars.appendChild(document.createElement("i"))});
 $("#rep").onclick=function(){streak=streak>=6?0:streak+1;
  $$("#bars i").forEach(function(e,k){e.className=k<streak?"f":"";e.style.height=(k<streak?hs[k]:12)+"%"});
- $("#sn").textContent=streak+"/6";$("#rep").textContent=streak>=6?"Start over":"Repay on time"};
-var mer=[0,0,0];
+ $("#sn").textContent=streak+"/6";renderRep()};
 $$("#ch button").forEach(function(b,k){b.onclick=function(){mer[k]=mer[k]?0:1;b.setAttribute("aria-pressed",!!mer[k]);$$("#mg i")[k].className=mer[k]?"f":"";
  var m=mer[0]+mer[1]+mer[2];$("#emi").textContent=(3-m)+(m?1:0)}});
-function sum(){$("#sum").innerHTML="<span>"+P[per].l+"</span><span>"+inr(+val.value)+" property</span>";
- var t="Hi HomiLab, I want to apply for the property loan journey. I am: "+P[per].l+". Property value about "+inr(+val.value)+".";
- $$(".cta").forEach(function(a){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(t);a.target="_blank";a.rel="noopener"})}
+function sum(){var ty=ptype>=0?t("types")[ptype]:"",who=t("who_"+per);
+ $("#sum").innerHTML="<span>"+who+"</span><span>"+(ty?ty+" · ":"")+inr(+val.value)+"</span>";
+ var m=t("wa").replace("{who}",who).replace("{type}",ty||t("nspec")).replace("{val}",inr(+val.value));
+ $$(".cta").forEach(function(a){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(m);a.target="_blank";a.rel="noopener"})}
 var sl=$("#sl"),kn=$("#kn"),fl=$("#fl"),drag=false,sx=0,mx=0,mv=0;
 function setX(x){kn.style.transform="translateX("+x+"px)";fl.style.width=(x+54)+"px"}
 function applyNow(){var u=document.querySelector(".cta").href,w=window.open(u,"_blank","noopener");if(!w)location.href=u;setTimeout(function(){setX(0)},900)}
@@ -358,7 +522,8 @@ $$("[data-close]").forEach(function(b){b.onclick=function(){b.closest("dialog").
 $$("dialog").forEach(function(d){d.addEventListener("click",function(e){if(e.target===d)d.close()});d.addEventListener("close",function(){document.body.classList.remove("lock")})});
 $("#yr").textContent=new Date().getFullYear();
 var cau=$("#cau");if("IntersectionObserver" in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}})},{threshold:.25}).observe(cau)}else cau.classList.add("in");
-setPer("s");showVal();upd();
+try{var sv=localStorage.getItem("hl-lang");if(sv&&T[sv])L=sv;else{var nl=(navigator.language||"en").slice(0,2);if(T[nl])L=nl}}catch(e){}
+apply();upd();
 </script>
 </body>
 </html>
